@@ -1,0 +1,14 @@
+# Changelog
+
+## v1.0.0
+
+First edition.
+
+- Three official indices in one long table, 1,690 values in 40 series: DLD's Mo'asher sales price index (monthly,
+  quarterly and yearly, March 2011 to May 2024, with DLD's AED index price), the DDSE Residential Property Price Index
+  (quarterly, Q1 2020 to Q2 2026) and the DDSE Residential Rent Price Index (monthly, January 2025 to October 2026).
+- A rebased copy on Q1 2024 = 100 and on Q1 2025 = 100.
+- The comparison of the two price indices over Q1 2020 to Q1 2024.
+- 32 values from DLD's own 2020–2022 releases, compared with the portal file.
+- An interactive chart where the reader picks the base month, and two SVG charts.
+- Sources: Dubai Data portal files retrieved on 24 November 2026.

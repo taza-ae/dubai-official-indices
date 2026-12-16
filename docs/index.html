@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dubai's official home price and rent indices on one chart, with the base month you choose</title>
+<meta name="description" content="The Dubai Land Department's Mo'asher sales price index and the Dubai Data and Statistics Establishment's residential price and rent indices, drawn together. Pick any month as 100 and compare.">
+<link rel="canonical" href="https://taza-ae.github.io/dubai-official-indices/">
+<style>
+:root{--ink:#0f2a3d;--ink2:#4a5b68;--line:#dde4ea;--bg:#f7fafb;--card:#fff;--a:#257de0;--b:#f47230;--c:#00b894;--d:#f2a600;--e:#ee7fac;--f:#7c8ea0}
+@media (prefers-color-scheme:dark){:root{--ink:#e8f0f5;--ink2:#a9b8c3;--line:#2a3a46;--bg:#0c1820;--card:#12222d;--a:#5aa0f0;--b:#ff8a50;--c:#3cc3a0;--d:#f5bb3a;--e:#f39cc0;--f:#9aabbb}}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg)}
+main{max-width:980px;margin:0 auto;padding:20px 16px 48px}
+h1{font-size:1.45rem;line-height:1.25;margin:.2em 0 .3em}
+.lead{color:var(--ink2);margin:0 0 14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:12px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px 16px}
+label{display:block;font-size:.85rem;color:var(--ink2)}
+select{width:100%;font:inherit;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:.85rem;margin:4px 0 6px}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend i{display:inline-block;width:18px;height:0;border-top:3px solid}
+.legend i.q{border-top-style:dashed}
+svg{display:block;width:100%;height:auto;touch-action:pan-y}
+svg text{fill:var(--ink2);font-size:12px}
+.grid-l{stroke:var(--line)}
+.base-l{stroke:var(--ink2);stroke-dasharray:2 3}
+#tip{font-size:.85rem;color:var(--ink);min-height:2.6em;margin-top:6px}
+table{width:100%;border-collapse:collapse;font-size:.9rem}
+th,td{text-align:left;padding:6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.8rem;color:var(--ink2);font-weight:600}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.muted{color:var(--ink2);font-size:.85rem}
+a{color:var(--a)}
+footer{margin-top:24px;font-size:.85rem;color:var(--ink2)}
+@media (max-width:620px){.hide-s{display:none}}
+</style>
+</head>
+<body>
+<main>
+<h1>Dubai's official home price and rent indices, on one chart</h1>
+<p class="lead">Three official indices with three bases: the Dubai Land Department's Mo'asher sales price index (January 2012 = 1), and the Dubai Data and Statistics Establishment's residential property price index and rent price index (2024 = 100). Pick any month as 100 to compare their paths. The values are the publishers' own; nothing here is a Taza index.</p>
+
+<div class="card">
+  <div class="grid">
+    <div><label for="view">What to compare</label><select id="view"></select></div>
+    <div><label for="base">Set to 100 in</label><select id="base"></select></div>
+  </div>
+  <p class="muted" id="viewnote" style="margin:8px 0 0"></p>
+</div>
+
+<div class="card">
+  <div class="legend" id="legend"></div>
+  <svg id="chart" viewBox="0 0 900 420" role="img" aria-labelledby="ctitle"><title id="ctitle">Index values rebased to the chosen month</title></svg>
+  <div id="tip">Move over the chart, or tap it, to read the values of one month.</div>
+</div>
+
+<div class="card">
+  <table>
+    <thead><tr><th>Series</th><th class="n">At base</th><th class="n">Latest</th><th class="n">Change</th><th class="hide-s">Latest period</th></tr></thead>
+    <tbody id="rows"></tbody>
+  </table>
+  <p class="muted" id="missing"></p>
+</div>
+
+<div class="card muted">
+  <b>How to read it.</b> Solid lines are monthly series, dashed lines quarterly ones; a quarter is drawn at its first month. A monthly series is set to 100 at the chosen month; a quarterly series at the quarter that contains it. Mo'asher is smoothed by its publisher over 12 months (monthly) and 5 quarters (quarterly), so it turns later than an unsmoothed series. The Dubai Data portal's copy of Mo'asher ends in May 2024. The two price indices overlap only from Q1 2020 to Q1 2024; the rent index starts in January 2025. Rebasing changes the scale, never the percentage change between two dates of one series.
+  <br><br><b>Sources.</b> Dubai Land Department and Dubai Data and Statistics Establishment, open data on the Dubai Data portal, under the portal's Open Data Licence. The publishers have not reviewed or endorsed this page. Files, method and limits: <a href="https://github.com/taza-ae/dubai-official-indices">github.com/taza-ae/dubai-official-indices</a>.
+</div>
+
+<footer>Made by <a href="https://taza.ae/">Taza</a>. Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city. Source line for reuse: <i>Source: Taza (https://taza.ae), dubai-official-indices</i>.</footer>
+</main>
+<script src="data.js"></script>
+<script>
+(function(){
+var D = window.INDICES, S = {};
+D.series.forEach(function(s){ S[s.id] = s; });
+var VIEWS = [
+  {name:"City: the two official price indices", ids:["dld_mo_asher_sales_all_m","dld_mo_asher_sales_all_q","ddse_rppi_all_q"], base:"2020-01",
+   note:"Mo'asher (DLD) and the Residential Property Price Index (DDSE), all homes. Over Q1 2020 to Q1 2024 they rose by almost the same amount."},
+  {name:"Flats: the two price indices", ids:["dld_mo_asher_sales_flats_m","dld_mo_asher_sales_flats_q","ddse_rppi_flats_q"], base:"2020-01",
+   note:"Flats are where the two indices part most: Mo'asher shows a much faster rise from 2020 to 2024 than the DDSE index."},
+  {name:"Villas: the two price indices", ids:["dld_mo_asher_sales_villas_m","dld_mo_asher_sales_villas_q","ddse_rppi_villas_q"], base:"2020-01",
+   note:"For villas the DDSE index rose faster than Mo'asher over the same four years."},
+  {name:"Prices and rents (DDSE)", ids:["ddse_rppi_all_q","ddse_rppi_flats_q","ddse_rppi_villas_q","ddse_rent_units_m","ddse_rent_villas_m"], base:"2025-01",
+   note:"Both DDSE indices share the base 2024 = 100, so January 2025 = 100 shows prices and rents side by side."},
+  {name:"Rents: new leases and renewals (DDSE)", ids:["ddse_rent_units_new_m","ddse_rent_units_renew_m","ddse_rent_villas_new_m","ddse_rent_villas_renew_m"], base:"2025-01",
+   note:"Rents on new leases and on renewed leases, flats and villas. In 2026 new-lease rents turned down while renewals kept rising."},
+  {name:"Flat prices: new and resale, ready and off-plan (DDSE)", ids:["ddse_rppi_flats_primary_offplan_q","ddse_rppi_flats_primary_exist_q","ddse_rppi_flats_secondary_offplan_q","ddse_rppi_flats_secondary_exist_q"], base:"2024-01",
+   note:"Primary is a first sale by the developer, secondary a resale; existing is a ready home, off-plan one not yet built. These parts start in Q1 2024."},
+  {name:"Villa prices: new and resale, ready and off-plan (DDSE)", ids:["ddse_rppi_villas_primary_offplan_q","ddse_rppi_villas_primary_exist_q","ddse_rppi_villas_secondary_offplan_q","ddse_rppi_villas_secondary_exist_q"], base:"2024-01",
+   note:"The same split for villas. Smaller groups of sales move more from quarter to quarter."},
+  {name:"Mo'asher since 2011 (DLD)", ids:["dld_mo_asher_sales_all_m","dld_mo_asher_sales_flats_m","dld_mo_asher_sales_villas_m"], base:"2012-01",
+   note:"The full monthly Mo'asher series on the Dubai Data portal, from March 2011 to May 2024, on its own base January 2012 = 100."}
+];
+var COLORS = ["--a","--b","--c","--d","--e","--f"];
+var NAMES = {dld_mo_asher_sales:"Mo'asher (DLD)", ddse_rppi:"Price index (DDSE)", ddse_rent:"Rent index (DDSE)"};
+var SEG = {all:"all homes", flats:"flats", villas:"villas", units:"flats (units)", units_new:"flats, new leases", units_renew:"flats, renewals", villas_new:"villas, new leases", villas_renew:"villas, renewals"};
+function label(s){ var seg = SEG[s.segment] || s.label.replace(/ - /g, ", ").replace("Exist", "existing").toLowerCase(); return NAMES[s.index] + ", " + seg + (s.freq === "Q" ? ", quarterly" : ", monthly"); }
+function mi(m){ return (+m.slice(0,4))*12 + (+m.slice(5,7)) - 1; }
+function mm(i){ var y = Math.floor(i/12), m = i%12 + 1; return y + "-" + (m < 10 ? "0" : "") + m; }
+var MON = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+function pretty(m, q){ var y = m.slice(0,4), k = +m.slice(5,7); return q ? "Q" + (Math.floor((k-1)/3)+1) + " " + y : MON[k-1] + " " + y; }
+function at(s, m){
+  var i = mi(m);
+  for (var k = 0; k < s.points.length; k++){
+    var j = mi(s.points[k][0]);
+    if (s.freq === "Q" ? (i >= j && i < j+3) : i === j) return s.points[k][1];
+  }
+  return null;
+}
+var view = document.getElementById("view"), base = document.getElementById("base");
+VIEWS.forEach(function(v, i){ var o = document.createElement("option"); o.value = i; o.textContent = v.name; view.appendChild(o); });
+function months(list){
+  var lo = 1e9, hi = -1;
+  list.forEach(function(s){ lo = Math.min(lo, mi(s.points[0][0])); hi = Math.max(hi, mi(s.points[s.points.length-1][0]) + (s.freq === "Q" ? 2 : 0)); });
+  var out = []; for (var i = lo; i <= hi; i++) out.push(mm(i)); return out;
+}
+function fillBase(v){
+  var list = v.ids.map(function(id){ return S[id]; });
+  base.innerHTML = "";
+  months(list).forEach(function(m){ var o = document.createElement("option"); o.value = m; o.textContent = pretty(m); if (m === v.base) o.selected = true; base.appendChild(o); });
+}
+var svg = document.getElementById("chart"), W = 900, H = 420, L = 44, R = 12, T = 14, B = 30;
+function size(){ var w = svg.parentNode.clientWidth || 900; W = Math.max(320, Math.min(900, Math.round(w - 32))); H = Math.round(W < 600 ? W * 0.82 : W * 0.47); svg.setAttribute("viewBox", "0 0 " + W + " " + H); }
+var state = null;
+function draw(){
+  size(); var v = VIEWS[+view.value], b = base.value;
+  document.getElementById("viewnote").textContent = v.note;
+  var list = v.ids.map(function(id, k){ var s = S[id]; return {s:s, color:"var(" + COLORS[k % COLORS.length] + ")", ref:at(s, b)}; });
+  var shown = list.filter(function(x){ return x.ref !== null; }), missing = list.filter(function(x){ return x.ref === null; });
+  var all = months(list.map(function(x){ return x.s; })), x0 = mi(all[0]), x1 = mi(all[all.length-1]);
+  var lo = 1e9, hi = -1e9;
+  shown.forEach(function(x){ x.s.points.forEach(function(p){ var y = 100*p[1]/x.ref; lo = Math.min(lo, y); hi = Math.max(hi, y); }); });
+  if (!shown.length){ lo = 90; hi = 110; }
+  var pad = (hi - lo) * 0.08 || 5; lo -= pad; hi += pad;
+  var step = [5,10,20,25,50,100].find(function(s){ return (hi-lo)/s <= 7; }) || 100;
+  function X(i){ return L + (W-L-R) * (x1 === x0 ? 0.5 : (i - x0) / (x1 - x0)); }
+  function Y(y){ return T + (H-T-B) * (1 - (y - lo) / (hi - lo)); }
+  var h = [];
+  for (var g = Math.ceil(lo/step)*step; g <= hi; g += step){ h.push('<line class="grid-l" x1="'+L+'" x2="'+(W-R)+'" y1="'+Y(g)+'" y2="'+Y(g)+'"/><text x="'+(L-6)+'" y="'+(Y(g)+4)+'" text-anchor="end">'+g+'</text>'); }
+  var y0 = Math.ceil(x0/12), y1 = Math.floor(x1/12), every = Math.max(1, Math.ceil((y1-y0+1)/(W < 600 ? 5 : 9)));
+  for (var yy = y0; yy <= y1; yy++){ var xi = yy*12; if ((yy - y0) % every) continue; h.push('<text x="'+X(xi)+'" y="'+(H-10)+'" text-anchor="middle">'+yy+'</text><line class="grid-l" x1="'+X(xi)+'" x2="'+X(xi)+'" y1="'+(H-B)+'" y2="'+(H-B+5)+'"/>'); }
+  if (y1 - y0 < 3){ for (var mq = x0; mq <= x1; mq++){ if (mq % 12 === 6) h.push('<text x="'+X(mq)+'" y="'+(H-10)+'" text-anchor="middle">Jul</text>'); } }
+  h.push('<line class="base-l" x1="'+X(mi(b))+'" x2="'+X(mi(b))+'" y1="'+T+'" y2="'+(H-B)+'"/>');
+  shown.forEach(function(x){
+    var d = x.s.points.map(function(p, k){ return (k ? "L" : "M") + X(mi(p[0])).toFixed(1) + "," + Y(100*p[1]/x.ref).toFixed(1); }).join("");
+    h.push('<path d="'+d+'" fill="none" stroke="'+x.color+'" stroke-width="2.4" stroke-linejoin="round"'+(x.s.freq === "Q" ? ' stroke-dasharray="7 4"' : '')+'/>');
+  });
+  h.push('<line id="cursor" x1="0" x2="0" y1="'+T+'" y2="'+(H-B)+'" stroke="var(--ink2)" stroke-width="1" visibility="hidden"/>');
+  svg.innerHTML = '<title id="ctitle">' + v.name + ', set to 100 in ' + pretty(b) + '</title>' + h.join("");
+  document.getElementById("legend").innerHTML = list.map(function(x){ return '<span'+(x.ref === null ? ' style="opacity:.45"' : '')+'><i class="'+(x.s.freq === "Q" ? "q" : "")+'" style="border-color:'+x.color+'"></i>'+label(x.s)+'</span>'; }).join("");
+  document.getElementById("rows").innerHTML = shown.map(function(x){
+    var last = x.s.points[x.s.points.length-1], q = x.s.freq === "Q", r = 100*last[1]/x.ref;
+    return '<tr><td><span style="color:'+x.color+'">&#9632;</span> '+label(x.s)+'</td><td class="n">100.0</td><td class="n">'+r.toFixed(1)+'</td><td class="n">'+(r >= 100 ? "+" : "")+(r-100).toFixed(1)+'%</td><td class="hide-s">'+pretty(last[0], q)+'</td></tr>';
+  }).join("");
+  document.getElementById("missing").textContent = missing.length ? "Not drawn, because they have no value in " + pretty(b) + ": " + missing.map(function(x){ return label(x.s); }).join("; ") + ". Choose another month." : "";
+  state = {X:X, x0:x0, x1:x1, shown:shown};
+}
+function readAt(clientX){
+  if (!state) return;
+  var r = svg.getBoundingClientRect(), px = (clientX - r.left) / r.width * W;
+  var i = Math.round(state.x0 + (px - L) / (W-L-R) * (state.x1 - state.x0));
+  i = Math.max(state.x0, Math.min(state.x1, i));
+  var m = mm(i), c = document.getElementById("cursor");
+  c.setAttribute("x1", state.X(i)); c.setAttribute("x2", state.X(i)); c.setAttribute("visibility", "visible");
+  var parts = state.shown.map(function(x){ var v = at(x.s, m); return v === null ? null : '<span style="color:'+x.color+'">&#9632;</span> ' + label(x.s) + ": <b>" + (100*v/x.ref).toFixed(1) + "</b> (published " + v + ")"; }).filter(Boolean);
+  document.getElementById("tip").innerHTML = "<b>" + pretty(m) + "</b><br>" + (parts.length ? parts.join("<br>") : "No value in this month.");
+}
+svg.addEventListener("pointermove", function(e){ readAt(e.clientX); });
+svg.addEventListener("pointerdown", function(e){ readAt(e.clientX); });
+view.addEventListener("change", function(){ fillBase(VIEWS[+view.value]); draw(); });
+base.addEventListener("change", draw);
+var rt; window.addEventListener("resize", function(){ clearTimeout(rt); rt = setTimeout(draw, 150); });
+fillBase(VIEWS[0]); draw();
+})();
+</script>
+</body>
+</html>

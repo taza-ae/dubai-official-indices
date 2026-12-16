@@ -1,0 +1,17 @@
+name: check
+on: [push, pull_request]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Rebuild the tables from sources/ and compare
+        run: |
+          python scripts/build.py
+          python scripts/charts.py
+          git diff --exit-code -- data results docs/data.js figures img
+      - name: Check every value against its source cell
+        run: python tests/verify.py

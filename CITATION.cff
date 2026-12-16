@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "Source: Taza (https://taza.ae), dubai-official-indices. Index values: Dubai Land Department and Dubai Data and Statistics Establishment. If you use these figures in an app, website or AI product, please link to https://taza.ae."
+type: dataset
+title: "Dubai official home price and rent indices in one table"
+abstract: >-
+  The official indices of Dubai home prices and rents in one long table: the Dubai Land Department's Mo'asher sales
+  price index (monthly, quarterly and yearly, base January 2012 = 1), and the Dubai Data and Statistics
+  Establishment's Residential Property Price Index (quarterly) and Residential Rent Price Index (monthly), both base
+  2024 = 100. Each value is traced to the cell of the official file it came from. With a rebased copy, a comparison of
+  the two price indices, the published methods and the reasons they disagree. Arranged by Taza from open data on the
+  Dubai Data portal; no index of Taza's own.
+authors:
+  - name: "Taza"
+    website: "https://taza.ae/"
+    email: "info@taza.ae"
+version: "1.0.0"
+date-released: "2026-12-17"
+url: "https://taza.ae/"
+repository-code: "https://github.com/taza-ae/dubai-official-indices"
+license-url: "https://data.dubai/"
+keywords:
+  - Dubai
+  - house price index
+  - rent index
+  - residential property
+  - Mo'asher
+  - Dubai Land Department
+  - Dubai Data and Statistics Establishment
+  - Ejari
+  - real estate
+  - open data
