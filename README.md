@@ -171,11 +171,15 @@ A short machine-readable summary is in [`llms.txt`](llms.txt).
 
 ## More open data from Taza
 
-- [dubai-net-rental-yields](https://github.com/taza-ae/dubai-net-rental-yields): what Dubai apartments yield before and after the service charge
-- [dubai-open-property-data](https://github.com/taza-ae/dubai-open-property-data): a field guide to the Dubai Land Department files
-- [dubai-open-data-catalog](https://github.com/taza-ae/dubai-open-data-catalog): every open dataset on the Dubai Data portal, described
-- [dubai-growth](https://github.com/taza-ae/dubai-growth): population and building permits by community
-- The whole library: [github.com/taza-ae](https://github.com/taza-ae)
+- [Dubai net rental yields](https://github.com/taza-ae/dubai-net-rental-yields): rental yield of apartments by
+  area, before and after the building service charge
+- [Dubai service charges vs rents](https://github.com/taza-ae/dubai-service-charges-vs-rents): how the two moved in
+  the same apartment buildings, city lines from every base year
+- [Dubai homes pipeline](https://github.com/taza-ae/dubai-homes-pipeline): homes due and homes finished by year,
+  city totals from the projects register
+- [Dubai's AED 2 million line](https://github.com/taza-ae/dubai-golden-visa-line): registered home sales just above
+  and just below the Golden Visa threshold, year by year
+- [All open data and tools from Taza](https://taza.ae/open-data/), also on [GitHub](https://github.com/taza-ae)
 
 Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
 See [registered prices and rents for every building and area of Dubai](https://taza.ae/dubai/),
