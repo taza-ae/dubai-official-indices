@@ -1,5 +1,7 @@
 <!--hf-->
 <p align="center"><a href="https://github.com/taza-ae/dubai-official-indices"><img src="img/cover.png" alt="Dubai's official home price and rent indices in one table, with the base month you choose. By Taza." width="100%"></a></p>
+
+[![DOI](https://zenodo.org/badge/DOI/{{DOI}}.svg)](https://doi.org/{{DOI}})
 <!--/hf-->
 
 # Dubai official home price and rent indices
@@ -12,6 +14,7 @@ indices disagree. No index of Taza's own.
 
 **[Interactive chart: pick the base month](https://taza-ae.github.io/dubai-official-indices/)** · [GitHub]({{GITHUB_URL}})
 (method, checks, build scripts) · [Map of Dubai home prices and rents](https://taza.ae/) ·
+[DOI {{DOI}}](https://doi.org/{{DOI}}) ·
 <!--hf-->[Kaggle edition](https://www.kaggle.com/datasets/{{KAGGLE_ID}}/dubai-official-indices)<!--/hf--><!--kaggle-->[Hugging Face edition](https://huggingface.co/datasets/{{HF_ID}}/dubai-official-indices)<!--/kaggle-->
 
 From Q1 2020 to Q1 2024 the two official price indices agree for all homes (+45.6% and +44.2%) and disagree for flats
@@ -75,6 +78,20 @@ the same quarter).
 
 Apps, websites, journalists and AI products that use these figures: please link to https://taza.ae. It is a request,
 not a condition.
+
+To cite: Taza, "Dubai official home price and rent indices in one table",
+{{GITHUB_URL}}, doi:{{DOI}}.
+
+```bibtex
+@misc{taza_dubai_official_indices,
+  author       = {{Taza}},
+  title        = {Dubai official home price and rent indices in one table},
+  year         = {2026},
+  howpublished = {\url{https://github.com/taza-ae/dubai-official-indices}},
+  doi          = {{{DOI}}},
+  note         = {Source: Taza (https://taza.ae), dubai-official-indices}
+}
+```
 
 ## About Taza
 
