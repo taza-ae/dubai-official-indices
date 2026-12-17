@@ -126,7 +126,10 @@ later value in the open data.
 
 ## Also on
 
-The Hugging Face and Kaggle editions are prepared in `.github/editions/` and are published with the first release.
+- Hugging Face: [taza-ae/dubai-official-indices](https://huggingface.co/datasets/taza-ae/dubai-official-indices)
+- Kaggle: [tazaae/dubai-official-indices](https://www.kaggle.com/datasets/tazaae/dubai-official-indices), with a
+  [starter notebook](https://www.kaggle.com/code/tazaae/dubai-official-home-price-indices-starter)
+- Interactive chart: [taza-ae.github.io/dubai-official-indices](https://taza-ae.github.io/dubai-official-indices/)
 
 ## How to cite
 

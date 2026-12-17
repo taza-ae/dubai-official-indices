@@ -48,8 +48,8 @@ d[d.series_id.isin(["dld_mo_asher_sales_flats_q", "ddse_rppi_flats_q"])].pivot(i
 <!--/hf-->
 <!--kaggle-->
 ```python
-import pandas as pd
-d = pd.read_csv("/kaggle/input/dubai-official-indices/indices_rebased.csv")
+import glob, pandas as pd
+d = pd.read_csv(glob.glob("/kaggle/input/**/indices_rebased.csv", recursive=True)[0])
 d[d.series_id.isin(["dld_mo_asher_sales_flats_q", "ddse_rppi_flats_q"])].pivot(index="period", columns="series_id", values="rebased_2024q1")
 ```
 
