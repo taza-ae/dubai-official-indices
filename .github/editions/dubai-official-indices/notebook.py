@@ -1,5 +1,5 @@
 # %% [markdown]
-# # Dubai official price and rent indices: starter notebook
+# # Dubai official home price indices: starter
 #
 # The Dubai Land Department's Mo'asher sales price index and the Dubai Data and Statistics Establishment's
 # Residential Property Price Index and Residential Rent Price Index, in one table. Arranged by

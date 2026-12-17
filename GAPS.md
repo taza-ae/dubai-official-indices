@@ -4,7 +4,7 @@ What is missing or not yet checked, and what would close it.
 
 | Gap | Why it matters | What would close it |
 |---|---|---|
-| The two DDSE tables were copied from the portal's JSON answer and checked then only by the number of points. No second publication of their values was found on pages open without signing in | A copying slip would not be caught | A fresh download of tables 878458285 and 250159075 (needs a signed-in portal session), compared cell by cell with `sources/`; or a DDSE release that prints some values |
+| **The DDSE values come from one copy, with no second source.** The two DDSE tables were copied once from the portal's JSON answer and checked then only by the number of points. No second publication of their values was found on pages open without signing in | A copying slip would not be caught | A fresh download of tables 878458285 and 250159075 (needs a signed-in portal session), compared cell by cell with `sources/`; or a DDSE release that prints some values |
 | No published method found for the DDSE price index or the DDSE rent index | The reasons the two price indices differ cannot be fully explained | The methodology note of each index, if DDSE publishes one |
 | No release date for the DDSE tables | `source_load_date` is empty for them | The dataset page fields "last updated" on the portal (signed in) |
 | Mo'asher in the open data ends in May 2024 | Nothing official from DLD after that in these files | A newer `residential_sale_index` file, or DLD's monthly reports after May 2024 |

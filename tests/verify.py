@@ -6,6 +6,7 @@ Standard library only. Exit code 0 means every check passed.
 """
 import csv
 import io
+import math
 import os
 import sys
 
@@ -90,7 +91,7 @@ def main():
         if freq == "Q":
             return values.get((sid, "%d-Q%d" % (y, q)))
         ms = [values.get((sid, "%04d-%02d" % (y, 3 * q - 2 + k))) for k in range(3)]
-        return sum(ms) / 3 if None not in ms else None
+        return math.fsum(ms) / 3 if None not in ms else None
 
     for r in reb:
         v = values[(r["series_id"], r["period"])]

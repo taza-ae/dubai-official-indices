@@ -194,6 +194,13 @@ See [registered prices and rents for every building and area of Dubai](https://t
 
 Index values: the Dubai Data portal's **Open Data Licence**, from the Dubai Land Department and the Dubai Data and
 Statistics Establishment. Text and charts: **CC BY 4.0**, Taza. Code: **MIT**. Details in [`LICENSE.md`](LICENSE.md).
+**The files in [`sources/`](sources/) may be republished.** All three come from the Dubai Data portal under its Open
+Data Licence, which lets anyone use the information, including "issuing copies to the public", for any purpose
+(clause 2.1). The conditions are kept here: the originators are named and linked (3.2), the same terms pass on to
+you with no extra ones (3.1, 3.4), changed tables stay under the licence (3.3), and the original information is
+never sold (3.6). The Mo'asher file is the portal's download, decompressed; the two DDSE files are the portal's
+tables written to CSV, with one comment line naming the table.
+
 The publishers have not reviewed or endorsed this work; their names are used only to state the source. Editions and
 corrections are in [`CHANGELOG.md`](CHANGELOG.md); questions and corrections are welcome as
 [issues](https://github.com/taza-ae/dubai-official-indices/issues) or at info@taza.ae.

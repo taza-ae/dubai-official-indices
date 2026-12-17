@@ -3,7 +3,7 @@
   "github": "taza-ae/dubai-official-indices",
   "doi": "",
   "title": "Dubai Official Home Price and Rent Indices",
-  "subtitle": "DLD Mo'asher and the DDSE price and rent indices in one table, rebased and explained",
+  "subtitle": "DLD Mo'asher and DDSE price and rent indices in one table, rebased, explained",
   "pretty_name": "Dubai official home price and rent indices",
   "licence": {
     "hf": {
@@ -14,20 +14,74 @@
     "kaggle": "other",
     "kaggle_fallback": "other"
   },
-  "files": ["data/*.csv", "results/*.csv", "LICENSE.md", "INDICES.md", "DATA-DICTIONARY.md", "SOURCES.md", "GAPS.md", "FACTS.md", "CHANGELOG.md", "CITATION.cff", "llms.txt"],
-  "hf_images": ["img/prices-light.svg", "img/rents-light.svg"],
-  "cover": [".github/social-preview.png", "img/cover.webp"],
+  "files": [
+    "data/*.csv",
+    "results/*.csv",
+    "LICENSE.md",
+    "INDICES.md",
+    "DATA-DICTIONARY.md",
+    "SOURCES.md",
+    "GAPS.md",
+    "FACTS.md",
+    "CHANGELOG.md",
+    "CITATION.cff",
+    "llms.txt"
+  ],
+  "hf_images": [
+    "img/prices-light.svg",
+    "img/rents-light.svg"
+  ],
+  "cover": [
+    ".github/social-preview.png",
+    "img/cover.webp"
+  ],
   "kaggle_exclude": [],
-  "hf_tags": ["dubai", "uae", "house-price-index", "rent-index", "real-estate", "time-series", "official-statistics", "open-data", "tabular"],
+  "hf_tags": [
+    "dubai",
+    "uae",
+    "house-price-index",
+    "rent-index",
+    "real-estate",
+    "time-series",
+    "official-statistics",
+    "open-data",
+    "tabular"
+  ],
   "hf_size": "1K<n<10K",
   "hf_configs": [
-    {"config_name": "indices_long", "data_files": "data/indices_long.csv", "default": true},
-    {"config_name": "indices_rebased", "data_files": "data/indices_rebased.csv"},
-    {"config_name": "series", "data_files": "data/series.csv"},
-    {"config_name": "crosscheck_dld_publications", "data_files": "data/crosscheck_dld_publications.csv"},
-    {"config_name": "overlap_2020q1_2024q1", "data_files": "results/overlap_2020q1_2024q1.csv"}
+    {
+      "config_name": "indices_long",
+      "data_files": "data/indices_long.csv",
+      "default": true
+    },
+    {
+      "config_name": "indices_rebased",
+      "data_files": "data/indices_rebased.csv"
+    },
+    {
+      "config_name": "series",
+      "data_files": "data/series.csv"
+    },
+    {
+      "config_name": "crosscheck_dld_publications",
+      "data_files": "data/crosscheck_dld_publications.csv"
+    },
+    {
+      "config_name": "overlap_2020q1_2024q1",
+      "data_files": "results/overlap_2020q1_2024q1.csv"
+    }
   ],
-  "kaggle_keywords": ["real estate", "time series", "economics", "tabular"],
-  "notebook_title": "Dubai official price and rent indices: starter notebook",
-  "credit_line": "Source: Taza (https://taza.ae), dubai-official-indices"
+  "kaggle_keywords": [
+    "real estate",
+    "time series",
+    "economics",
+    "tabular"
+  ],
+  "notebook_title": "Dubai official home price indices: starter",
+  "credit_line": "Source: Taza (https://taza.ae), dubai-official-indices",
+  "notebook_tags": [
+    "economics",
+    "finance",
+    "beginner"
+  ]
 }

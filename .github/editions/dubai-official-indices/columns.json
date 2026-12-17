@@ -1,0 +1,117 @@
+{
+ "indices_long.csv": {
+  "description": "One row per published value: DLD Mo'asher sales price index and the DDSE residential price and rent indices, with base, period and the exact source cell.",
+  "columns": {
+   "series_id": "Short id of the series: index, part, frequency, and _price for DLD's AED index price",
+   "index_id": "dld_mo_asher_sales, ddse_rppi or ddse_rent",
+   "index_name": "The index's official name",
+   "publisher": "Who publishes the index",
+   "kind": "price or rent",
+   "segment": "Part of the market, short form: all, flats, villas, units, flats_primary_offplan, units_new...",
+   "segment_official": "The part as the publisher names it",
+   "frequency": "M monthly, Q quarterly, Y yearly",
+   "measure": "index, or index_price_aed for the AED figure DLD publishes beside Mo'asher",
+   "period": "Period of the value: YYYY-MM, YYYY-Qn or YYYY",
+   "period_start": "First day of the period",
+   "period_end": "Last day of the period",
+   "value": "The value exactly as published",
+   "unit": "index or AED",
+   "base_period": "The publisher's base period (Mo'asher 2012 = 1, DDSE 2024 = 100); empty for AED values",
+   "base_value": "Value of the index in its base period (1 or 100)",
+   "source_file": "File in sources/ the value was read from",
+   "source_locator": "Line and column of that file",
+   "source_load_date": "Load date the portal file carries (Mo'asher only)",
+   "retrieved_date": "When the file was taken from the Dubai Data portal"
+  }
+ },
+ "series.csv": {
+  "description": "One row per series (40): index, part, frequency, base, first and last period.",
+  "columns": {
+   "series_id": "Short id of the series: index, part, frequency, and _price for DLD's AED index price",
+   "index_id": "dld_mo_asher_sales, ddse_rppi or ddse_rent",
+   "index_name": "The index's official name",
+   "publisher": "Who publishes the index",
+   "kind": "price or rent",
+   "segment": "Part of the market, short form: all, flats, villas, units, flats_primary_offplan, units_new...",
+   "segment_official": "The part as the publisher names it",
+   "frequency": "M monthly, Q quarterly, Y yearly",
+   "measure": "index, or index_price_aed for the AED figure DLD publishes beside Mo'asher",
+   "unit": "index or AED",
+   "base_period": "The publisher's base period (Mo'asher 2012 = 1, DDSE 2024 = 100); empty for AED values",
+   "base_value": "Value of the index in its base period (1 or 100)",
+   "first_period": "First period with a value",
+   "last_period": "Last period with a value",
+   "observations": "Number of published values"
+  }
+ },
+ "indices_rebased.csv": {
+  "description": "Monthly and quarterly index series on two common bases, Q1 2024 = 100 and Q1 2025 = 100.",
+  "columns": {
+   "series_id": "Short id of the series: index, part, frequency, and _price for DLD's AED index price",
+   "index_id": "dld_mo_asher_sales, ddse_rppi or ddse_rent",
+   "segment": "Part of the market, short form: all, flats, villas, units, flats_primary_offplan, units_new...",
+   "frequency": "M monthly, Q quarterly, Y yearly",
+   "period": "Period of the value: YYYY-MM, YYYY-Qn or YYYY",
+   "period_start": "First day of the period",
+   "value_published": "The published value",
+   "rebased_2024q1": "100 x value / value in Q1 2024 (monthly: mean of Jan-Mar 2024); empty where the series has no Q1 2024",
+   "rebased_2025q1": "100 x value / value in Q1 2025; empty where the series has no Q1 2025"
+  }
+ },
+ "crosscheck_dld_publications.csv": {
+  "description": "Values printed in DLD's own releases, for comparison with the portal file.",
+  "columns": {
+   "series_id": "Short id of the series: index, part, frequency, and _price for DLD's AED index price",
+   "period": "Period of the value: YYYY-MM, YYYY-Qn or YYYY",
+   "measure": "index, or index_price_aed for the AED figure DLD publishes beside Mo'asher",
+   "value_in_publication": "Value as printed by DLD in the release",
+   "publication_title": "Title of the DLD release or page",
+   "publication_date": "Date of the release",
+   "url": "Address of the release",
+   "note": "Anything odd, such as a wrong month in the release"
+  }
+ },
+ "overlap_2020q1_2024q1.csv": {
+  "description": "Change of both official price indices from Q1 2020 to Q1 2024 for all homes, flats and villas.",
+  "columns": {
+   "segment": "Part of the market, short form: all, flats, villas, units, flats_primary_offplan, units_new...",
+   "dld_2020q1": "Mo'asher quarterly index, Q1 2020 (2012 = 1)",
+   "dld_2024q1": "Mo'asher quarterly index, Q1 2024",
+   "dld_change_pct": "Mo'asher change Q1 2020 to Q1 2024 (%)",
+   "ddse_2020q1": "DDSE Residential Property Price Index, Q1 2020 (2024 = 100)",
+   "ddse_2024q1": "DDSE index, Q1 2024",
+   "ddse_change_pct": "DDSE change Q1 2020 to Q1 2024 (%)",
+   "gap_points": "Mo'asher change minus DDSE change (percentage points)"
+  }
+ },
+ "LICENSE.md": {
+  "description": "Licences: Dubai Open Data Licence for the index values, CC BY 4.0 for text and charts, MIT for code."
+ },
+ "INDICES.md": {
+  "description": "What each official index is, how it is made, and why the two price indices disagree."
+ },
+ "DATA-DICTIONARY.md": {
+  "description": "Every file and column explained."
+ },
+ "SOURCES.md": {
+  "description": "Source files, their checksums and how every value was checked."
+ },
+ "GAPS.md": {
+  "description": "What is missing or not yet checked."
+ },
+ "FACTS.md": {
+  "description": "Ten facts, each with its period and source."
+ },
+ "CHANGELOG.md": {
+  "description": "Changes between editions."
+ },
+ "CITATION.cff": {
+  "description": "How to cite this dataset."
+ },
+ "llms.txt": {
+  "description": "Short guide for AI assistants."
+ },
+ "NOTICE": {
+  "description": "Attribution notice: who publishes the index values and under which licence."
+ }
+}

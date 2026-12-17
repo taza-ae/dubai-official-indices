@@ -5,6 +5,7 @@ Reads only sources/ and writes data/, results/ and docs/data.json. Standard libr
 """
 import csv
 import json
+import math
 import os
 from collections import OrderedDict
 
@@ -193,7 +194,7 @@ def main():
             return hit[0] if hit else None
         months = ["%04d-%02d" % (y, 3 * q - 2 + k) for k in range(3)]
         hit = [float(o["value"]) for o in obs if o["period"] in months]
-        return sum(hit) / 3 if len(hit) == 3 else None
+        return math.fsum(hit) / 3 if len(hit) == 3 else None
 
     rcols = ["series_id", "index_id", "segment", "frequency", "period", "period_start", "value_published",
              "rebased_2024q1", "rebased_2025q1"]
