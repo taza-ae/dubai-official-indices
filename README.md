@@ -4,6 +4,8 @@
 
 # Dubai's official home price and rent indices, in one table
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25319135.svg)](https://doi.org/10.5281/zenodo.25319135)
+
 Dubai's official indices of home prices and rents, each with its own format and base year, gathered into one tidy,
 documented table. Every value is the publisher's own and is traced by a script to the cell of the official file it
 came from.
@@ -126,6 +128,7 @@ later value in the open data.
 
 ## Also on
 
+- Zenodo: [10.5281/zenodo.25319135](https://doi.org/10.5281/zenodo.25319135)
 - Hugging Face: [taza-ae/dubai-official-indices](https://huggingface.co/datasets/taza-ae/dubai-official-indices)
 - Kaggle: [tazaae/dubai-official-indices](https://www.kaggle.com/datasets/tazaae/dubai-official-indices), with a
   [starter notebook](https://www.kaggle.com/code/tazaae/dubai-official-home-price-indices-starter)
@@ -133,7 +136,7 @@ later value in the open data.
 
 ## How to cite
 
-> Taza, "Dubai official home price and rent indices in one table", https://github.com/taza-ae/dubai-official-indices.
+> Taza, "Dubai official home price and rent indices in one table", https://github.com/taza-ae/dubai-official-indices, https://doi.org/10.5281/zenodo.25319135.
 > Index values: Dubai Land Department and Dubai Data and Statistics Establishment, Dubai Data portal.
 
 ```bibtex
@@ -142,6 +145,7 @@ later value in the open data.
   title        = {Dubai official home price and rent indices in one table},
   year         = {2026},
   howpublished = {\url{https://github.com/taza-ae/dubai-official-indices}},
+  doi          = {10.5281/zenodo.25319135},
   note         = {Index values: Dubai Land Department and Dubai Data and Statistics Establishment, Dubai Data portal}
 }
 ```
