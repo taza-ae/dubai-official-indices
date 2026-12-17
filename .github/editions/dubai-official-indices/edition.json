@@ -80,6 +80,7 @@
     "time series analysis"
   ],
   "notebook_title": "Dubai official home price indices: starter",
+  "sources": "Three official index files from the Dubai Data portal: the Mo'asher price index of the Dubai Land Department, and the price and rent indices of the Dubai Data and Statistics Establishment.",
   "credit_line": "Source: Taza (https://taza.ae), dubai-official-indices",
   "notebook_tags": [
     "economics",
