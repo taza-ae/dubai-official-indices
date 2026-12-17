@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.0.2
+
+- First release archived on Zenodo, with a DOI. No change in the data.
+
 ## v1.0.1
 
 No change to the data. Kaggle edition: tags that Kaggle accepts ("time series" was refused).
