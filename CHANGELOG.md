@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.0.1
+
+No change to the data. Kaggle edition: tags that Kaggle accepts ("time series" was refused).
+
 ## v1.0.0
 
 First edition.

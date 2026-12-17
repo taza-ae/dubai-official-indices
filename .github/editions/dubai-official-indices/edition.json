@@ -73,9 +73,11 @@
   ],
   "kaggle_keywords": [
     "real estate",
-    "time series",
+    "housing",
     "economics",
-    "tabular"
+    "asia",
+    "tabular",
+    "time series analysis"
   ],
   "notebook_title": "Dubai official home price indices: starter",
   "credit_line": "Source: Taza (https://taza.ae), dubai-official-indices",
