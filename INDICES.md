@@ -20,8 +20,8 @@ rebased copy in `data/indices_rebased.csv`, which divides each series by one of 
 | Method published | yes: hedonic regression, double-imputation Fisher index, smoothed | not found | not found |
 | Also published as | an AED "index price" beside each value | | |
 
-"Span in the open data" is what the copies in `sources/` hold. The `published` and `retrieved` dates of each copy
-are in `SOURCES.md`.
+"Span in the open data" is what the copies in `sources/` hold. The day each copy was last read from the portal is in
+`sources/retrieved.json` and in the `retrieved_date` column of the data.
 
 ## 1. Mo'asher, the Dubai Land Department's sales price index
 
@@ -135,6 +135,7 @@ The city figure agrees. The parts do not. Five reasons, from what the publishers
    that levels are not compared across bases.
 
 **Revisions.** DLD states that it does not revise past releases except to fix errors, and the 32 points checked
-against its 2020–2022 releases match. For the two DDSE indices we have one copy only, so revisions cannot be judged
-yet. The next edition of this repository will compare a new copy with this one and record every changed value in
+against its 2020–2022 releases match. The two DDSE tables have been read twice so far, on 24 November and
+23 December 2026: all 352 values of the first copy were equal in the second (see `SOURCES.md`). `scripts/fetch.py`
+reads both tables again and prints every earlier value that the publisher revised; a revised value is recorded in
 `CHANGELOG.md`.
