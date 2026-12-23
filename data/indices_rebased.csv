@@ -658,6 +658,7 @@ ddse_rppi_all_q,ddse_rppi,all,Q,2025-Q3,2025-07-01,108.12,110.87,102.09
 ddse_rppi_all_q,ddse_rppi,all,Q,2025-Q4,2025-10-01,110.51,113.32,104.34
 ddse_rppi_all_q,ddse_rppi,all,Q,2026-Q1,2026-01-01,112.96,115.83,106.66
 ddse_rppi_all_q,ddse_rppi,all,Q,2026-Q2,2026-04-01,109.50,112.28,103.39
+ddse_rppi_all_q,ddse_rppi,all,Q,2026-Q3,2026-07-01,108.45,111.21,102.40
 ddse_rppi_flats_primary_exist_q,ddse_rppi,flats_primary_exist,Q,2024-Q1,2024-01-01,99.84,100.00,95.32
 ddse_rppi_flats_primary_exist_q,ddse_rppi,flats_primary_exist,Q,2024-Q2,2024-04-01,100.64,100.80,96.09
 ddse_rppi_flats_primary_exist_q,ddse_rppi,flats_primary_exist,Q,2024-Q3,2024-07-01,99.23,99.39,94.74
@@ -668,6 +669,7 @@ ddse_rppi_flats_primary_exist_q,ddse_rppi,flats_primary_exist,Q,2025-Q3,2025-07-
 ddse_rppi_flats_primary_exist_q,ddse_rppi,flats_primary_exist,Q,2025-Q4,2025-10-01,105.57,105.74,100.79
 ddse_rppi_flats_primary_exist_q,ddse_rppi,flats_primary_exist,Q,2026-Q1,2026-01-01,110.69,110.87,105.68
 ddse_rppi_flats_primary_exist_q,ddse_rppi,flats_primary_exist,Q,2026-Q2,2026-04-01,109.26,109.44,104.32
+ddse_rppi_flats_primary_exist_q,ddse_rppi,flats_primary_exist,Q,2026-Q3,2026-07-01,107.31,107.48,102.45
 ddse_rppi_flats_primary_offplan_q,ddse_rppi,flats_primary_offplan,Q,2024-Q1,2024-01-01,97.61,100.00,93.06
 ddse_rppi_flats_primary_offplan_q,ddse_rppi,flats_primary_offplan,Q,2024-Q2,2024-04-01,98.40,100.81,93.81
 ddse_rppi_flats_primary_offplan_q,ddse_rppi,flats_primary_offplan,Q,2024-Q3,2024-07-01,101.77,104.26,97.03
@@ -678,6 +680,7 @@ ddse_rppi_flats_primary_offplan_q,ddse_rppi,flats_primary_offplan,Q,2025-Q3,2025
 ddse_rppi_flats_primary_offplan_q,ddse_rppi,flats_primary_offplan,Q,2025-Q4,2025-10-01,107.79,110.43,102.76
 ddse_rppi_flats_primary_offplan_q,ddse_rppi,flats_primary_offplan,Q,2026-Q1,2026-01-01,108.08,110.73,103.04
 ddse_rppi_flats_primary_offplan_q,ddse_rppi,flats_primary_offplan,Q,2026-Q2,2026-04-01,106.82,109.44,101.84
+ddse_rppi_flats_primary_offplan_q,ddse_rppi,flats_primary_offplan,Q,2026-Q3,2026-07-01,104.19,106.74,99.33
 ddse_rppi_flats_primary_q,ddse_rppi,flats_primary,Q,2024-Q1,2024-01-01,98.23,100.00,93.69
 ddse_rppi_flats_primary_q,ddse_rppi,flats_primary,Q,2024-Q2,2024-04-01,99.02,100.80,94.44
 ddse_rppi_flats_primary_q,ddse_rppi,flats_primary,Q,2024-Q3,2024-07-01,101.06,102.88,96.39
@@ -688,6 +691,7 @@ ddse_rppi_flats_primary_q,ddse_rppi,flats_primary,Q,2025-Q3,2025-07-01,105.73,10
 ddse_rppi_flats_primary_q,ddse_rppi,flats_primary,Q,2025-Q4,2025-10-01,107.17,109.10,102.21
 ddse_rppi_flats_primary_q,ddse_rppi,flats_primary,Q,2026-Q1,2026-01-01,108.80,110.76,103.77
 ddse_rppi_flats_primary_q,ddse_rppi,flats_primary,Q,2026-Q2,2026-04-01,107.50,109.44,102.53
+ddse_rppi_flats_primary_q,ddse_rppi,flats_primary,Q,2026-Q3,2026-07-01,105.06,106.95,100.20
 ddse_rppi_flats_q,ddse_rppi,flats,Q,2020-Q1,2020-01-01,72.84,74.51,69.02
 ddse_rppi_flats_q,ddse_rppi,flats,Q,2020-Q2,2020-04-01,72.34,74.00,68.54
 ddse_rppi_flats_q,ddse_rppi,flats,Q,2020-Q3,2020-07-01,68.62,70.19,65.02
@@ -714,6 +718,7 @@ ddse_rppi_flats_q,ddse_rppi,flats,Q,2025-Q3,2025-07-01,107.74,110.21,102.08
 ddse_rppi_flats_q,ddse_rppi,flats,Q,2025-Q4,2025-10-01,109.30,111.80,103.56
 ddse_rppi_flats_q,ddse_rppi,flats,Q,2026-Q1,2026-01-01,112.00,114.57,106.12
 ddse_rppi_flats_q,ddse_rppi,flats,Q,2026-Q2,2026-04-01,108.36,110.84,102.67
+ddse_rppi_flats_q,ddse_rppi,flats,Q,2026-Q3,2026-07-01,106.83,109.28,101.22
 ddse_rppi_flats_secondary_exist_q,ddse_rppi,flats_secondary_exist,Q,2024-Q1,2024-01-01,97.51,100.00,91.64
 ddse_rppi_flats_secondary_exist_q,ddse_rppi,flats_secondary_exist,Q,2024-Q2,2024-04-01,97.80,100.30,91.91
 ddse_rppi_flats_secondary_exist_q,ddse_rppi,flats_secondary_exist,Q,2024-Q3,2024-07-01,101.07,103.65,94.98
@@ -724,6 +729,7 @@ ddse_rppi_flats_secondary_exist_q,ddse_rppi,flats_secondary_exist,Q,2025-Q3,2025
 ddse_rppi_flats_secondary_exist_q,ddse_rppi,flats_secondary_exist,Q,2025-Q4,2025-10-01,111.42,114.27,104.71
 ddse_rppi_flats_secondary_exist_q,ddse_rppi,flats_secondary_exist,Q,2026-Q1,2026-01-01,115.76,118.72,108.79
 ddse_rppi_flats_secondary_exist_q,ddse_rppi,flats_secondary_exist,Q,2026-Q2,2026-04-01,109.81,112.61,103.20
+ddse_rppi_flats_secondary_exist_q,ddse_rppi,flats_secondary_exist,Q,2026-Q3,2026-07-01,109.34,112.13,102.75
 ddse_rppi_flats_secondary_offplan_q,ddse_rppi,flats_secondary_offplan,Q,2024-Q1,2024-01-01,97.74,100.00,93.67
 ddse_rppi_flats_secondary_offplan_q,ddse_rppi,flats_secondary_offplan,Q,2024-Q2,2024-04-01,98.72,101.00,94.60
 ddse_rppi_flats_secondary_offplan_q,ddse_rppi,flats_secondary_offplan,Q,2024-Q3,2024-07-01,101.50,103.85,97.27
@@ -734,6 +740,7 @@ ddse_rppi_flats_secondary_offplan_q,ddse_rppi,flats_secondary_offplan,Q,2025-Q3,
 ddse_rppi_flats_secondary_offplan_q,ddse_rppi,flats_secondary_offplan,Q,2025-Q4,2025-10-01,106.99,109.46,102.53
 ddse_rppi_flats_secondary_offplan_q,ddse_rppi,flats_secondary_offplan,Q,2026-Q1,2026-01-01,107.05,109.53,102.59
 ddse_rppi_flats_secondary_offplan_q,ddse_rppi,flats_secondary_offplan,Q,2026-Q2,2026-04-01,105.95,108.40,101.53
+ddse_rppi_flats_secondary_offplan_q,ddse_rppi,flats_secondary_offplan,Q,2026-Q3,2026-07-01,103.03,105.41,98.74
 ddse_rppi_flats_secondary_q,ddse_rppi,flats_secondary,Q,2024-Q1,2024-01-01,97.58,100.00,92.22
 ddse_rppi_flats_secondary_q,ddse_rppi,flats_secondary,Q,2024-Q2,2024-04-01,98.06,100.49,92.68
 ddse_rppi_flats_secondary_q,ddse_rppi,flats_secondary,Q,2024-Q3,2024-07-01,101.19,103.70,95.63
@@ -744,6 +751,7 @@ ddse_rppi_flats_secondary_q,ddse_rppi,flats_secondary,Q,2025-Q3,2025-07-01,108.5
 ddse_rppi_flats_secondary_q,ddse_rppi,flats_secondary,Q,2025-Q4,2025-10-01,110.14,112.87,104.09
 ddse_rppi_flats_secondary_q,ddse_rppi,flats_secondary,Q,2026-Q1,2026-01-01,113.25,116.06,107.03
 ddse_rppi_flats_secondary_q,ddse_rppi,flats_secondary,Q,2026-Q2,2026-04-01,108.70,111.40,102.73
+ddse_rppi_flats_secondary_q,ddse_rppi,flats_secondary,Q,2026-Q3,2026-07-01,107.53,110.20,101.63
 ddse_rppi_villas_primary_exist_q,ddse_rppi,villas_primary_exist,Q,2024-Q1,2024-01-01,93.82,100.00,88.07
 ddse_rppi_villas_primary_exist_q,ddse_rppi,villas_primary_exist,Q,2024-Q2,2024-04-01,93.12,99.25,87.41
 ddse_rppi_villas_primary_exist_q,ddse_rppi,villas_primary_exist,Q,2024-Q3,2024-07-01,101.82,108.53,95.58
@@ -754,6 +762,7 @@ ddse_rppi_villas_primary_exist_q,ddse_rppi,villas_primary_exist,Q,2025-Q3,2025-0
 ddse_rppi_villas_primary_exist_q,ddse_rppi,villas_primary_exist,Q,2025-Q4,2025-10-01,120.97,128.94,113.55
 ddse_rppi_villas_primary_exist_q,ddse_rppi,villas_primary_exist,Q,2026-Q1,2026-01-01,120.38,128.31,113.00
 ddse_rppi_villas_primary_exist_q,ddse_rppi,villas_primary_exist,Q,2026-Q2,2026-04-01,106.84,113.88,100.29
+ddse_rppi_villas_primary_exist_q,ddse_rppi,villas_primary_exist,Q,2026-Q3,2026-07-01,112.35,119.75,105.46
 ddse_rppi_villas_primary_offplan_q,ddse_rppi,villas_primary_offplan,Q,2024-Q1,2024-01-01,101.15,100.00,95.85
 ddse_rppi_villas_primary_offplan_q,ddse_rppi,villas_primary_offplan,Q,2024-Q2,2024-04-01,95.02,93.94,90.04
 ddse_rppi_villas_primary_offplan_q,ddse_rppi,villas_primary_offplan,Q,2024-Q3,2024-07-01,101.38,100.23,96.07
@@ -764,6 +773,7 @@ ddse_rppi_villas_primary_offplan_q,ddse_rppi,villas_primary_offplan,Q,2025-Q3,20
 ddse_rppi_villas_primary_offplan_q,ddse_rppi,villas_primary_offplan,Q,2025-Q4,2025-10-01,114.91,113.60,108.89
 ddse_rppi_villas_primary_offplan_q,ddse_rppi,villas_primary_offplan,Q,2026-Q1,2026-01-01,115.51,114.20,109.46
 ddse_rppi_villas_primary_offplan_q,ddse_rppi,villas_primary_offplan,Q,2026-Q2,2026-04-01,115.14,113.83,109.11
+ddse_rppi_villas_primary_offplan_q,ddse_rppi,villas_primary_offplan,Q,2026-Q3,2026-07-01,118.50,117.15,112.29
 ddse_rppi_villas_primary_q,ddse_rppi,villas_primary,Q,2024-Q1,2024-01-01,100.78,100.00,95.45
 ddse_rppi_villas_primary_q,ddse_rppi,villas_primary,Q,2024-Q2,2024-04-01,94.92,94.19,89.90
 ddse_rppi_villas_primary_q,ddse_rppi,villas_primary,Q,2024-Q3,2024-07-01,101.40,100.62,96.04
@@ -774,6 +784,7 @@ ddse_rppi_villas_primary_q,ddse_rppi,villas_primary,Q,2025-Q3,2025-07-01,107.01,
 ddse_rppi_villas_primary_q,ddse_rppi,villas_primary,Q,2025-Q4,2025-10-01,115.22,114.33,109.13
 ddse_rppi_villas_primary_q,ddse_rppi,villas_primary,Q,2026-Q1,2026-01-01,115.76,114.86,109.64
 ddse_rppi_villas_primary_q,ddse_rppi,villas_primary,Q,2026-Q2,2026-04-01,114.71,113.82,108.65
+ddse_rppi_villas_primary_q,ddse_rppi,villas_primary,Q,2026-Q3,2026-07-01,118.18,117.27,111.93
 ddse_rppi_villas_q,ddse_rppi,villas,Q,2020-Q1,2020-01-01,55.47,57.94,51.04
 ddse_rppi_villas_q,ddse_rppi,villas,Q,2020-Q2,2020-04-01,54.47,56.90,50.12
 ddse_rppi_villas_q,ddse_rppi,villas,Q,2020-Q3,2020-07-01,54.51,56.94,50.16
@@ -800,6 +811,7 @@ ddse_rppi_villas_q,ddse_rppi,villas,Q,2025-Q3,2025-07-01,111.03,115.98,102.16
 ddse_rppi_villas_q,ddse_rppi,villas,Q,2025-Q4,2025-10-01,119.68,125.02,110.12
 ddse_rppi_villas_q,ddse_rppi,villas,Q,2026-Q1,2026-01-01,120.29,125.66,110.68
 ddse_rppi_villas_q,ddse_rppi,villas,Q,2026-Q2,2026-04-01,118.11,123.38,108.68
+ddse_rppi_villas_q,ddse_rppi,villas,Q,2026-Q3,2026-07-01,120.69,126.07,111.05
 ddse_rppi_villas_secondary_exist_q,ddse_rppi,villas_secondary_exist,Q,2024-Q1,2024-01-01,89.36,100.00,79.80
 ddse_rppi_villas_secondary_exist_q,ddse_rppi,villas_secondary_exist,Q,2024-Q2,2024-04-01,97.80,109.44,87.34
 ddse_rppi_villas_secondary_exist_q,ddse_rppi,villas_secondary_exist,Q,2024-Q3,2024-07-01,104.35,116.77,93.19
@@ -810,6 +822,7 @@ ddse_rppi_villas_secondary_exist_q,ddse_rppi,villas_secondary_exist,Q,2025-Q3,20
 ddse_rppi_villas_secondary_exist_q,ddse_rppi,villas_secondary_exist,Q,2025-Q4,2025-10-01,122.66,137.26,109.54
 ddse_rppi_villas_secondary_exist_q,ddse_rppi,villas_secondary_exist,Q,2026-Q1,2026-01-01,124.73,139.58,111.39
 ddse_rppi_villas_secondary_exist_q,ddse_rppi,villas_secondary_exist,Q,2026-Q2,2026-04-01,121.98,136.50,108.93
+ddse_rppi_villas_secondary_exist_q,ddse_rppi,villas_secondary_exist,Q,2026-Q3,2026-07-01,123.61,138.33,110.39
 ddse_rppi_villas_secondary_offplan_q,ddse_rppi,villas_secondary_offplan,Q,2024-Q1,2024-01-01,96.24,100.00,88.42
 ddse_rppi_villas_secondary_offplan_q,ddse_rppi,villas_secondary_offplan,Q,2024-Q2,2024-04-01,95.74,99.48,87.96
 ddse_rppi_villas_secondary_offplan_q,ddse_rppi,villas_secondary_offplan,Q,2024-Q3,2024-07-01,103.17,107.20,94.78
@@ -820,6 +833,7 @@ ddse_rppi_villas_secondary_offplan_q,ddse_rppi,villas_secondary_offplan,Q,2025-Q
 ddse_rppi_villas_secondary_offplan_q,ddse_rppi,villas_secondary_offplan,Q,2025-Q4,2025-10-01,121.38,126.12,111.51
 ddse_rppi_villas_secondary_offplan_q,ddse_rppi,villas_secondary_offplan,Q,2026-Q1,2026-01-01,120.88,125.60,111.05
 ddse_rppi_villas_secondary_offplan_q,ddse_rppi,villas_secondary_offplan,Q,2026-Q2,2026-04-01,118.09,122.70,108.49
+ddse_rppi_villas_secondary_offplan_q,ddse_rppi,villas_secondary_offplan,Q,2026-Q3,2026-07-01,120.63,125.34,110.82
 ddse_rppi_villas_secondary_q,ddse_rppi,villas_secondary,Q,2024-Q1,2024-01-01,93.15,100.00,84.48
 ddse_rppi_villas_secondary_q,ddse_rppi,villas_secondary,Q,2024-Q2,2024-04-01,96.67,103.78,87.67
 ddse_rppi_villas_secondary_q,ddse_rppi,villas_secondary,Q,2024-Q3,2024-07-01,103.70,111.33,94.05
@@ -830,6 +844,7 @@ ddse_rppi_villas_secondary_q,ddse_rppi,villas_secondary,Q,2025-Q3,2025-07-01,113
 ddse_rppi_villas_secondary_q,ddse_rppi,villas_secondary,Q,2025-Q4,2025-10-01,121.95,130.92,110.60
 ddse_rppi_villas_secondary_q,ddse_rppi,villas_secondary,Q,2026-Q1,2026-01-01,122.61,131.63,111.20
 ddse_rppi_villas_secondary_q,ddse_rppi,villas_secondary,Q,2026-Q2,2026-04-01,119.84,128.65,108.69
+ddse_rppi_villas_secondary_q,ddse_rppi,villas_secondary,Q,2026-Q3,2026-07-01,121.97,130.94,110.62
 ddse_rent_all_m,ddse_rent,all,M,2025-01,2025-01-01,105.31,,99.33
 ddse_rent_all_m,ddse_rent,all,M,2025-02,2025-02-01,106.06,,100.03
 ddse_rent_all_m,ddse_rent,all,M,2025-03,2025-03-01,106.7,,100.64
@@ -852,6 +867,7 @@ ddse_rent_all_m,ddse_rent,all,M,2026-07,2026-07-01,115.45,,108.89
 ddse_rent_all_m,ddse_rent,all,M,2026-08,2026-08-01,115.66,,109.09
 ddse_rent_all_m,ddse_rent,all,M,2026-09,2026-09-01,115.69,,109.12
 ddse_rent_all_m,ddse_rent,all,M,2026-10,2026-10-01,115.67,,109.10
+ddse_rent_all_m,ddse_rent,all,M,2026-11,2026-11-01,115.62,,109.05
 ddse_rent_units_m,ddse_rent,units,M,2025-01,2025-01-01,105.25,,99.31
 ddse_rent_units_m,ddse_rent,units,M,2025-02,2025-02-01,106.02,,100.04
 ddse_rent_units_m,ddse_rent,units,M,2025-03,2025-03-01,106.67,,100.65
@@ -874,6 +890,7 @@ ddse_rent_units_m,ddse_rent,units,M,2026-07,2026-07-01,115.5,,108.98
 ddse_rent_units_m,ddse_rent,units,M,2026-08,2026-08-01,115.68,,109.15
 ddse_rent_units_m,ddse_rent,units,M,2026-09,2026-09-01,115.7,,109.17
 ddse_rent_units_m,ddse_rent,units,M,2026-10,2026-10-01,115.65,,109.12
+ddse_rent_units_m,ddse_rent,units,M,2026-11,2026-11-01,115.57,,109.05
 ddse_rent_units_new_m,ddse_rent,units_new,M,2025-01,2025-01-01,106.12,,99.25
 ddse_rent_units_new_m,ddse_rent,units_new,M,2025-02,2025-02-01,106.95,,100.03
 ddse_rent_units_new_m,ddse_rent,units_new,M,2025-03,2025-03-01,107.68,,100.71
@@ -896,6 +913,7 @@ ddse_rent_units_new_m,ddse_rent,units_new,M,2026-07,2026-07-01,117.3,,109.71
 ddse_rent_units_new_m,ddse_rent,units_new,M,2026-08,2026-08-01,117.1,,109.52
 ddse_rent_units_new_m,ddse_rent,units_new,M,2026-09,2026-09-01,116.73,,109.18
 ddse_rent_units_new_m,ddse_rent,units_new,M,2026-10,2026-10-01,116.28,,108.76
+ddse_rent_units_new_m,ddse_rent,units_new,M,2026-11,2026-11-01,115.84,,108.35
 ddse_rent_units_renew_m,ddse_rent,units_renew,M,2025-01,2025-01-01,104.68,,99.35
 ddse_rent_units_renew_m,ddse_rent,units_renew,M,2025-02,2025-02-01,105.4,,100.04
 ddse_rent_units_renew_m,ddse_rent,units_renew,M,2025-03,2025-03-01,106,,100.61
@@ -918,6 +936,7 @@ ddse_rent_units_renew_m,ddse_rent,units_renew,M,2026-07,2026-07-01,114.31,,108.4
 ddse_rent_units_renew_m,ddse_rent,units_renew,M,2026-08,2026-08-01,114.75,,108.91
 ddse_rent_units_renew_m,ddse_rent,units_renew,M,2026-09,2026-09-01,115.03,,109.18
 ddse_rent_units_renew_m,ddse_rent,units_renew,M,2026-10,2026-10-01,115.23,,109.37
+ddse_rent_units_renew_m,ddse_rent,units_renew,M,2026-11,2026-11-01,115.4,,109.53
 ddse_rent_villas_m,ddse_rent,villas,M,2025-01,2025-01-01,105.49,,99.36
 ddse_rent_villas_m,ddse_rent,villas,M,2025-02,2025-02-01,106.2,,100.03
 ddse_rent_villas_m,ddse_rent,villas,M,2025-03,2025-03-01,106.81,,100.61
@@ -940,6 +959,7 @@ ddse_rent_villas_m,ddse_rent,villas,M,2026-07,2026-07-01,115.28,,108.58
 ddse_rent_villas_m,ddse_rent,villas,M,2026-08,2026-08-01,115.58,,108.87
 ddse_rent_villas_m,ddse_rent,villas,M,2026-09,2026-09-01,115.63,,108.91
 ddse_rent_villas_m,ddse_rent,villas,M,2026-10,2026-10-01,115.72,,109.00
+ddse_rent_villas_m,ddse_rent,villas,M,2026-11,2026-11-01,115.78,,109.05
 ddse_rent_villas_new_m,ddse_rent,villas_new,M,2025-01,2025-01-01,104.47,,99.32
 ddse_rent_villas_new_m,ddse_rent,villas_new,M,2025-02,2025-02-01,105.18,,100.00
 ddse_rent_villas_new_m,ddse_rent,villas_new,M,2025-03,2025-03-01,105.89,,100.68
@@ -962,6 +982,7 @@ ddse_rent_villas_new_m,ddse_rent,villas_new,M,2026-07,2026-07-01,112.55,,107.01
 ddse_rent_villas_new_m,ddse_rent,villas_new,M,2026-08,2026-08-01,112.15,,106.63
 ddse_rent_villas_new_m,ddse_rent,villas_new,M,2026-09,2026-09-01,111.46,,105.97
 ddse_rent_villas_new_m,ddse_rent,villas_new,M,2026-10,2026-10-01,111.01,,105.54
+ddse_rent_villas_new_m,ddse_rent,villas_new,M,2026-11,2026-11-01,110.47,,105.03
 ddse_rent_villas_renew_m,ddse_rent,villas_renew,M,2025-01,2025-01-01,106.18,,99.39
 ddse_rent_villas_renew_m,ddse_rent,villas_renew,M,2025-02,2025-02-01,106.89,,100.05
 ddse_rent_villas_renew_m,ddse_rent,villas_renew,M,2025-03,2025-03-01,107.44,,100.56
@@ -984,3 +1005,4 @@ ddse_rent_villas_renew_m,ddse_rent,villas_renew,M,2026-07,2026-07-01,117.13,,109
 ddse_rent_villas_renew_m,ddse_rent,villas_renew,M,2026-08,2026-08-01,117.9,,110.36
 ddse_rent_villas_renew_m,ddse_rent,villas_renew,M,2026-09,2026-09-01,118.46,,110.88
 ddse_rent_villas_renew_m,ddse_rent,villas_renew,M,2026-10,2026-10-01,118.91,,111.30
+ddse_rent_villas_renew_m,ddse_rent,villas_renew,M,2026-11,2026-11-01,119.37,,111.73

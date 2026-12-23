@@ -20,7 +20,7 @@ index, but flats rose 49.3% on one and 34.2% on the other** (quarterly index val
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="img/prices-dark.svg">
-  <img src="img/prices-light.svg" alt="Three small charts, Q1 2020 = 100. All homes: Mo'asher +45.6%, DDSE index +44.2% by Q1 2024. Flats: +49.3% and +34.2%. Villas: +65.8% and +72.6%. The DDSE index continues to Q2 2026." width="100%">
+  <img src="img/prices-light.svg" alt="Three small charts, Q1 2020 = 100. All homes: Mo'asher +45.6%, DDSE index +44.2% by Q1 2024. Flats: +49.3% and +34.2%. Villas: +65.8% and +72.6%. The DDSE index continues to Q3 2026." width="100%">
 </picture>
 
 ## The three indices
@@ -30,7 +30,7 @@ index, but flats rose 49.3% on one and 34.2% on the other** (quarterly index val
 | Publisher | Dubai Land Department, with Property Finder | Dubai Data and Statistics Establishment (DDSE) | DDSE, from Ejari |
 | Frequency | monthly, quarterly, yearly | quarterly | monthly |
 | Base | January 2012 = 1 | 2024 = 100 | 2024 = 100 |
-| In this edition | Mar 2011 to May 2024 | Q1 2020 to Q2 2026 | Jan 2025 to Oct 2026 |
+| In this edition | Mar 2011 to May 2024 | Q1 2020 to Q3 2026 | Jan 2025 to Nov 2026 |
 | Parts | all homes, flats, villas | all, flats, villas; new and resale, ready and off-plan | all, flats, villas; new leases and renewals |
 | Method | hedonic, published | not found | not found |
 
@@ -40,8 +40,8 @@ A few rows of [`data/indices_long.csv`](data/indices_long.csv) (some columns lef
 |---|---|---:|---|---:|---|
 | dld_mo_asher_sales_all_q | 2024-Q1 | 1.666 | 2012-Q1 | 1 | line 80, column all_quarterly_index |
 | ddse_rppi_all_q | 2024-Q1 | 97.52 | 2024 | 100 | line 3, column 2024Q1 |
-| ddse_rppi_flats_secondary_exist_q | 2026-Q2 | 109.81 | 2024 | 100 | line 10, column 2026Q2 |
-| ddse_rent_units_new_m | 2026-10 | 116.28 | 2024 | 100 | line 5, column 2026-10 |
+| ddse_rppi_flats_secondary_exist_q | 2026-Q3 | 109.34 | 2024 | 100 | line 10, column 2026Q3 |
+| ddse_rent_units_new_m | 2026-11 | 115.84 | 2024 | 100 | line 5, column 2026-11 |
 
 The two price indices describe the same quarter with 1.666 and 97.52. Neither number means anything beside the other
 until both are put on one base, which is what [`data/indices_rebased.csv`](data/indices_rebased.csv) and the
@@ -59,9 +59,9 @@ d[d.series_id.isin(["dld_mo_asher_sales_flats_q", "ddse_rppi_flats_q"])].pivot(i
 
 | File | Rows | What a row is |
 |---|---:|---|
-| [`data/indices_long.csv`](data/indices_long.csv) | 1,690 | One published value: index, publisher, part, frequency, period, value, base, source file and cell |
+| [`data/indices_long.csv`](data/indices_long.csv) | 1,712 | One published value: index, publisher, part, frequency, period, value, base, source file and cell |
 | [`data/series.csv`](data/series.csv) | 40 | One series, with its first and last period |
-| [`data/indices_rebased.csv`](data/indices_rebased.csv) | 985 | A monthly or quarterly index value, as published and on Q1 2024 = 100 and Q1 2025 = 100 |
+| [`data/indices_rebased.csv`](data/indices_rebased.csv) | 1,007 | A monthly or quarterly index value, as published and on Q1 2024 = 100 and Q1 2025 = 100 |
 | [`data/crosscheck_dld_publications.csv`](data/crosscheck_dld_publications.csv) | 32 | A value printed in DLD's own releases, for comparison with the open file |
 | [`results/overlap_2020q1_2024q1.csv`](results/overlap_2020q1_2024q1.csv) | 3 | The change of both price indices from Q1 2020 to Q1 2024, for all homes, flats and villas |
 | [`sources/`](sources/) | 3 files | The official files as downloaded from the Dubai Data portal |
@@ -84,7 +84,7 @@ The full account, with each publisher's own words and links, is in [`INDICES.md`
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="img/rents-dark.svg">
-  <img src="img/rents-light.svg" alt="Line chart of the DDSE Residential Rent Price Index, January 2025 to October 2026, base 2024 = 100. New-lease rents for flats peak near 117.5 in May 2026 and ease to 116.28; villa new leases fall to 111.01; renewals rise steadily to 115.23 for flats and 118.91 for villas." width="100%">
+  <img src="img/rents-light.svg" alt="Line chart of the DDSE Residential Rent Price Index, January 2025 to November 2026, base 2024 = 100. New-lease rents for flats peak near 117.5 in May 2026 and ease to 115.84; villa new leases fall to 110.47; renewals rise steadily to 115.40 for flats and 119.37 for villas." width="100%">
 </picture>
 
 Rents tell a second story the price indices cannot: in 2026 rents on **new** leases turned down while rents on

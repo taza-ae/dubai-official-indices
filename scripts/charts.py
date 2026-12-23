@@ -6,6 +6,7 @@ figures/  two neutral charts for encyclopaedias and newsrooms (CC BY 4.0), light
 img/      the same two charts in the repository's light and dark looks, for the README.
 """
 import csv
+import math
 import os
 from xml.sax.saxutils import escape
 
@@ -53,10 +54,26 @@ def mi(month):
     return int(month[:4]) * 12 + int(month[5:7]) - 1
 
 
+MONTH_NAMES = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October",
+               "November", "December"]
+
+
+def quarter_words(period):
+    """'2026-Q3' -> 'Q3 2026'."""
+    return "%s %s" % (period[-2:], period[:4])
+
+
+def month_words(month, short=False):
+    """'2026-11' -> 'November 2026' or 'Nov 2026'."""
+    name = MONTH_NAMES[int(month[5:7]) - 1]
+    return "%s %s" % (name[:3] if short else name, month[:4])
+
+
 def price_chart(v, th, credit):
     """Three panels: all homes, flats, villas. Both price indices set to 100 in Q1 2020."""
     W, H = 960, 505
     c = THEMES[th]
+    last_q = v["ddse_rppi_all_q"][-1][0]
     out = ['<svg xmlns="http://www.w3.org/2000/svg" width="%d" height="%d" viewBox="0 0 %d %d" font-family="%s">'
            % (W, H, W, H, FONT),
            '<title>Dubai home prices: the two official indices, Q1 2020 = 100</title>',
@@ -66,7 +83,7 @@ def price_chart(v, th, credit):
            'villas 65.8% and 72.6%.</desc>',
            '<rect width="%d" height="%d" fill="%s"/>' % (W, H, c["bg"]),
            '<text x="24" y="36" font-size="21" font-weight="bold" fill="%s">Dubai home prices: two official indices, Q1 2020 = 100</text>' % c["ink"],
-           '<text x="24" y="60" font-size="14" fill="%s">Quarterly. Both cover Q1 2020 to Q1 2024; the open copy of Mo\'asher ends there, the DDSE index goes on to Q2 2026.</text>' % c["ink2"]]
+           '<text x="24" y="60" font-size="14" fill="%s">Quarterly. Both cover Q1 2020 to Q1 2024; the open copy of Mo\'asher ends there, the DDSE index goes on to %s.</text>' % (c["ink2"], quarter_words(last_q))]
     # legend
     out.append('<line x1="24" x2="52" y1="86" y2="86" stroke="%s" stroke-width="3.5"/>' % c["a"])
     out.append('<text x="58" y="91" font-size="14" fill="%s">Mo\'asher sales price index (Dubai Land Department)</text>' % c["ink"])
@@ -75,7 +92,7 @@ def price_chart(v, th, credit):
     panels = [("all", "All homes"), ("flats", "Flats"), ("villas", "Villas")]
     pw, ph, top, left0, gap = 290, 290, 120, 40, 25
     lo, hi = 88, 225
-    q0, q1 = qi("2020-Q1"), qi("2026-Q2")
+    q0, q1 = qi("2020-Q1"), qi(last_q)
     for k, (seg, name) in enumerate(panels):
         x0 = left0 + k * (pw + gap)
         out.append('<rect x="%d" y="%d" width="%d" height="%d" rx="10" fill="%s"/>' % (x0 - 10, top - 8, pw + 16, ph + 44, c["panel"]))
@@ -113,25 +130,28 @@ def rent_chart(v, th, credit):
               ("ddse_rent_units_renew_m", "Flats, renewals", c["a"], ' stroke-dasharray="7 5"'),
               ("ddse_rent_villas_new_m", "Villas, new leases", c["b"], ""),
               ("ddse_rent_villas_renew_m", "Villas, renewals", c["b"], ' stroke-dasharray="7 5"')]
+    first_m, last_m = v[series[0][0]][0][1], v[series[0][0]][-1][1]
+    values = [val for sid, _, _, _ in series for _, _, val in v[sid]]
     out = ['<svg xmlns="http://www.w3.org/2000/svg" width="%d" height="%d" viewBox="0 0 %d %d" font-family="%s">'
            % (W, H, W, H, FONT),
            '<title>Dubai rents: new leases and renewals, Residential Rent Price Index, 2024 = 100</title>',
            '<desc>Residential Rent Price Index of the Dubai Data and Statistics Establishment, from Ejari, monthly, '
-           'January 2025 to October 2026, base 2024 = 100, as published. Rents on new leases peaked in 2026 and '
-           'eased; rents on renewals kept rising.</desc>',
+           '%s to %s, base 2024 = 100, as published. Four lines: new leases and renewals, for flats and for '
+           'villas.</desc>' % (month_words(first_m), month_words(last_m)),
            '<rect width="%d" height="%d" fill="%s"/>' % (W, H, c["bg"]),
            '<text x="24" y="36" font-size="21" font-weight="bold" fill="%s">Dubai rents: new leases and renewals, 2024 = 100</text>' % c["ink"],
            '<text x="24" y="60" font-size="14" fill="%s">Residential Rent Price Index (Dubai Data and Statistics Establishment, from Ejari), monthly, as published.</text>' % c["ink2"]]
-    m0, m1 = mi("2025-01"), mi("2026-10")
+    m0, m1 = mi(first_m), mi(last_m)
     L, R, T, B = 70, 200, 90, 70
-    lo, hi = 103, 121
+    lo, hi = math.floor(min(values)) - 1, math.ceil(max(values)) + 2
     X = lambda m: L + (W - L - R) * (m - m0) / (m1 - m0)
     Y = lambda y: T + (H - T - B) * (1 - (y - lo) / (hi - lo))
     out.append('<rect x="%d" y="%d" width="%d" height="%d" rx="10" fill="%s"/>' % (L - 50, T - 14, W - L - R + 190, H - T - B + 42, c["panel"]))
-    for g in range(104, 121, 4):
+    for g in range(4 * (lo // 4 + 1), hi, 4):
         out.append('<line x1="%.1f" x2="%.1f" y1="%.1f" y2="%.1f" stroke="%s"/>' % (X(m0), X(m1), Y(g), Y(g), c["grid"]))
         out.append('<text x="%.1f" y="%.1f" font-size="12" text-anchor="end" fill="%s">%d</text>' % (X(m0) - 8, Y(g) + 4, c["ink2"], g))
-    for m, lab in ((mi("2025-01"), "Jan 2025"), (mi("2025-07"), "Jul 2025"), (mi("2026-01"), "Jan 2026"), (mi("2026-07"), "Jul 2026")):
+    for m, lab in ((m, month_words("%04d-%02d" % (m // 12, m % 12 + 1), short=True))
+                   for m in range(m0, m1 + 1) if m % 6 == 0):
         out.append('<text x="%.1f" y="%.1f" font-size="12" text-anchor="middle" fill="%s">%s</text>' % (X(m), Y(lo) + 20, c["ink2"], lab))
     ends = []
     for sid, name, col, dash in series:

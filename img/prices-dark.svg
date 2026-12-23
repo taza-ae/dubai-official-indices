@@ -3,7 +3,7 @@
 <desc>Mo'asher, the sales price index of the Dubai Land Department, and the Residential Property Price Index of the Dubai Data and Statistics Establishment, quarterly, both set to 100 in Q1 2020. All homes, flats and villas. From Q1 2020 to Q1 2024 all homes rose 45.6% and 44.2%, flats 49.3% and 34.2%, villas 65.8% and 72.6%.</desc>
 <rect width="960" height="505" fill="#0c1820"/>
 <text x="24" y="36" font-size="21" font-weight="bold" fill="#e8f0f5">Dubai home prices: two official indices, Q1 2020 = 100</text>
-<text x="24" y="60" font-size="14" fill="#a9b8c3">Quarterly. Both cover Q1 2020 to Q1 2024; the open copy of Mo'asher ends there, the DDSE index goes on to Q2 2026.</text>
+<text x="24" y="60" font-size="14" fill="#a9b8c3">Quarterly. Both cover Q1 2020 to Q1 2024; the open copy of Mo'asher ends there, the DDSE index goes on to Q3 2026.</text>
 <line x1="24" x2="52" y1="86" y2="86" stroke="#5aa0f0" stroke-width="3.5"/>
 <text x="58" y="91" font-size="14" fill="#e8f0f5">Mo'asher sales price index (Dubai Land Department)</text>
 <line x1="430" x2="458" y1="86" y2="86" stroke="#ff8a50" stroke-width="3.5"/>
@@ -19,13 +19,13 @@
 <line x1="70.0" x2="320.0" y1="154.8" y2="154.8" stroke="#2a3a46"/>
 <text x="64.0" y="158.8" font-size="12" text-anchor="end" fill="#a9b8c3">220</text>
 <text x="70.0" y="404.0" font-size="12" text-anchor="middle" fill="#a9b8c3">2020</text>
-<text x="150.0" y="404.0" font-size="12" text-anchor="middle" fill="#a9b8c3">2022</text>
-<text x="230.0" y="404.0" font-size="12" text-anchor="middle" fill="#a9b8c3">2024</text>
-<text x="310.0" y="404.0" font-size="12" text-anchor="middle" fill="#a9b8c3">2026</text>
-<path d="M70.0,365.0L80.0,363.6L90.0,366.2L100.0,369.1L110.0,372.5L120.0,370.5L130.0,367.4L140.0,359.3L150.0,348.6L160.0,336.8L170.0,328.4L180.0,322.1L190.0,316.4L200.0,308.5L210.0,301.6L220.0,292.7L230.0,285.0" fill="none" stroke="#5aa0f0" stroke-width="3" stroke-linejoin="round"/>
-<circle cx="230.0" cy="285.0" r="4" fill="#5aa0f0"/>
-<path d="M70.0,365.0L80.0,366.7L90.0,373.3L100.0,371.4L110.0,368.4L120.0,365.0L130.0,349.7L140.0,344.7L150.0,340.7L160.0,336.0L170.0,327.8L180.0,320.7L190.0,312.1L200.0,306.1L210.0,298.8L220.0,298.6L230.0,287.6L240.0,286.1L250.0,277.6L260.0,273.2L270.0,265.8L280.0,262.0L290.0,260.1L300.0,253.9L310.0,247.6L320.0,256.5" fill="none" stroke="#ff8a50" stroke-width="3" stroke-linejoin="round"/>
-<circle cx="230.0" cy="287.6" r="4" fill="#ff8a50"/>
+<text x="146.9" y="404.0" font-size="12" text-anchor="middle" fill="#a9b8c3">2022</text>
+<text x="223.8" y="404.0" font-size="12" text-anchor="middle" fill="#a9b8c3">2024</text>
+<text x="300.8" y="404.0" font-size="12" text-anchor="middle" fill="#a9b8c3">2026</text>
+<path d="M70.0,365.0L79.6,363.6L89.2,366.2L98.8,369.1L108.5,372.5L118.1,370.5L127.7,367.4L137.3,359.3L146.9,348.6L156.5,336.8L166.2,328.4L175.8,322.1L185.4,316.4L195.0,308.5L204.6,301.6L214.2,292.7L223.8,285.0" fill="none" stroke="#5aa0f0" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="223.8" cy="285.0" r="4" fill="#5aa0f0"/>
+<path d="M70.0,365.0L79.6,366.7L89.2,373.3L98.8,371.4L108.5,368.4L118.1,365.0L127.7,349.7L137.3,344.7L146.9,340.7L156.5,336.0L166.2,327.8L175.8,320.7L185.4,312.1L195.0,306.1L204.6,298.8L214.2,298.6L223.8,287.6L233.5,286.1L243.1,277.6L252.7,273.2L262.3,265.8L271.9,262.0L281.5,260.1L291.2,253.9L300.8,247.6L310.4,256.5L320.0,259.2" fill="none" stroke="#ff8a50" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="223.8" cy="287.6" r="4" fill="#ff8a50"/>
 <text x="42" y="432" font-size="13" fill="#a9b8c3">Q1 2020 to Q1 2024: <tspan font-weight="bold" fill="#5aa0f0">+45.6%</tspan> and <tspan font-weight="bold" fill="#ff8a50">+44.2%</tspan></text>
 <rect x="345" y="112" width="306" height="334" rx="10" fill="#12222d"/>
 <text x="357" y="134" font-size="16" font-weight="bold" fill="#e8f0f5">Flats</text>
@@ -38,13 +38,13 @@
 <line x1="385.0" x2="635.0" y1="154.8" y2="154.8" stroke="#2a3a46"/>
 <text x="379.0" y="158.8" font-size="12" text-anchor="end" fill="#a9b8c3">220</text>
 <text x="385.0" y="404.0" font-size="12" text-anchor="middle" fill="#a9b8c3">2020</text>
-<text x="465.0" y="404.0" font-size="12" text-anchor="middle" fill="#a9b8c3">2022</text>
-<text x="545.0" y="404.0" font-size="12" text-anchor="middle" fill="#a9b8c3">2024</text>
-<text x="625.0" y="404.0" font-size="12" text-anchor="middle" fill="#a9b8c3">2026</text>
-<path d="M385.0,365.0L395.0,364.0L405.0,366.3L415.0,370.2L425.0,375.6L435.0,377.8L445.0,375.4L455.0,368.2L465.0,357.1L475.0,343.8L485.0,330.4L495.0,322.3L505.0,314.1L515.0,304.8L525.0,296.3L535.0,288.0L545.0,278.7" fill="none" stroke="#5aa0f0" stroke-width="3" stroke-linejoin="round"/>
-<circle cx="545.0" cy="278.7" r="4" fill="#5aa0f0"/>
-<path d="M385.0,365.0L395.0,366.2L405.0,375.1L415.0,374.5L425.0,373.0L435.0,373.5L445.0,358.6L455.0,355.8L465.0,349.9L475.0,346.5L485.0,338.1L495.0,330.0L505.0,322.2L515.0,318.8L525.0,312.8L535.0,314.9L545.0,305.0L555.0,303.7L565.0,296.9L575.0,293.0L585.0,286.3L595.0,283.9L605.0,281.0L615.0,277.3L625.0,270.8L635.0,279.6" fill="none" stroke="#ff8a50" stroke-width="3" stroke-linejoin="round"/>
-<circle cx="545.0" cy="305.0" r="4" fill="#ff8a50"/>
+<text x="461.9" y="404.0" font-size="12" text-anchor="middle" fill="#a9b8c3">2022</text>
+<text x="538.8" y="404.0" font-size="12" text-anchor="middle" fill="#a9b8c3">2024</text>
+<text x="615.8" y="404.0" font-size="12" text-anchor="middle" fill="#a9b8c3">2026</text>
+<path d="M385.0,365.0L394.6,364.0L404.2,366.3L413.8,370.2L423.5,375.6L433.1,377.8L442.7,375.4L452.3,368.2L461.9,357.1L471.5,343.8L481.2,330.4L490.8,322.3L500.4,314.1L510.0,304.8L519.6,296.3L529.2,288.0L538.8,278.7" fill="none" stroke="#5aa0f0" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="538.8" cy="278.7" r="4" fill="#5aa0f0"/>
+<path d="M385.0,365.0L394.6,366.2L404.2,375.1L413.8,374.5L423.5,373.0L433.1,373.5L442.7,358.6L452.3,355.8L461.9,349.9L471.5,346.5L481.2,338.1L490.8,330.0L500.4,322.2L510.0,318.8L519.6,312.8L529.2,314.9L538.8,305.0L548.5,303.7L558.1,296.9L567.7,293.0L577.3,286.3L586.9,283.9L596.5,281.0L606.2,277.3L615.8,270.8L625.4,279.6L635.0,283.2" fill="none" stroke="#ff8a50" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="538.8" cy="305.0" r="4" fill="#ff8a50"/>
 <text x="357" y="432" font-size="13" fill="#a9b8c3">Q1 2020 to Q1 2024: <tspan font-weight="bold" fill="#5aa0f0">+49.3%</tspan> and <tspan font-weight="bold" fill="#ff8a50">+34.2%</tspan></text>
 <rect x="660" y="112" width="306" height="334" rx="10" fill="#12222d"/>
 <text x="672" y="134" font-size="16" font-weight="bold" fill="#e8f0f5">Villas</text>
@@ -57,13 +57,13 @@
 <line x1="700.0" x2="950.0" y1="154.8" y2="154.8" stroke="#2a3a46"/>
 <text x="694.0" y="158.8" font-size="12" text-anchor="end" fill="#a9b8c3">220</text>
 <text x="700.0" y="404.0" font-size="12" text-anchor="middle" fill="#a9b8c3">2020</text>
-<text x="780.0" y="404.0" font-size="12" text-anchor="middle" fill="#a9b8c3">2022</text>
-<text x="860.0" y="404.0" font-size="12" text-anchor="middle" fill="#a9b8c3">2024</text>
-<text x="940.0" y="404.0" font-size="12" text-anchor="middle" fill="#a9b8c3">2026</text>
-<path d="M700.0,365.0L710.0,365.0L720.0,366.4L730.0,362.5L740.0,357.9L750.0,350.0L760.0,341.5L770.0,327.3L780.0,322.0L790.0,316.7L800.0,314.6L810.0,311.1L820.0,307.9L830.0,299.2L840.0,284.5L850.0,266.9L860.0,249.7" fill="none" stroke="#5aa0f0" stroke-width="3" stroke-linejoin="round"/>
-<circle cx="860.0" cy="249.7" r="4" fill="#5aa0f0"/>
-<path d="M700.0,365.0L710.0,368.1L720.0,368.0L730.0,362.5L740.0,355.4L750.0,340.6L760.0,324.5L770.0,313.1L780.0,314.7L790.0,306.2L800.0,298.4L810.0,294.3L820.0,283.3L830.0,270.1L840.0,259.3L850.0,252.2L860.0,237.8L870.0,236.7L880.0,215.1L890.0,207.7L900.0,196.9L910.0,181.1L920.0,189.5L930.0,162.2L940.0,160.3L950.0,167.2" fill="none" stroke="#ff8a50" stroke-width="3" stroke-linejoin="round"/>
-<circle cx="860.0" cy="237.8" r="4" fill="#ff8a50"/>
+<text x="776.9" y="404.0" font-size="12" text-anchor="middle" fill="#a9b8c3">2022</text>
+<text x="853.8" y="404.0" font-size="12" text-anchor="middle" fill="#a9b8c3">2024</text>
+<text x="930.8" y="404.0" font-size="12" text-anchor="middle" fill="#a9b8c3">2026</text>
+<path d="M700.0,365.0L709.6,365.0L719.2,366.4L728.8,362.5L738.5,357.9L748.1,350.0L757.7,341.5L767.3,327.3L776.9,322.0L786.5,316.7L796.2,314.6L805.8,311.1L815.4,307.9L825.0,299.2L834.6,284.5L844.2,266.9L853.8,249.7" fill="none" stroke="#5aa0f0" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="853.8" cy="249.7" r="4" fill="#5aa0f0"/>
+<path d="M700.0,365.0L709.6,368.1L719.2,368.0L728.8,362.5L738.5,355.4L748.1,340.6L757.7,324.5L767.3,313.1L776.9,314.7L786.5,306.2L796.2,298.4L805.8,294.3L815.4,283.3L825.0,270.1L834.6,259.3L844.2,252.2L853.8,237.8L863.5,236.7L873.1,215.1L882.7,207.7L892.3,196.9L901.9,181.1L911.5,189.5L921.2,162.2L930.8,160.3L940.4,167.2L950.0,159.0" fill="none" stroke="#ff8a50" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="853.8" cy="237.8" r="4" fill="#ff8a50"/>
 <text x="672" y="432" font-size="13" fill="#a9b8c3">Q1 2020 to Q1 2024: <tspan font-weight="bold" fill="#5aa0f0">+65.8%</tspan> and <tspan font-weight="bold" fill="#ff8a50">+72.6%</tspan></text>
 <text x="24" y="475" font-size="12" fill="#a9b8c3">Values as published, divided by their Q1 2020 value. Mo'asher is smoothed over 5 quarters by its publisher.</text>
 <text x="24" y="493" font-size="12" fill="#a9b8c3">taza.ae · dubai-official-indices</text>

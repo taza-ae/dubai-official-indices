@@ -16,7 +16,7 @@ rebased copy in `data/indices_rebased.csv`, which divides each series by one of 
 | Frequency in the open data | monthly, quarterly, yearly | quarterly | monthly |
 | Base | January 2012 = 1, Q1 2012 = 1, 2012 = 1 | 2024 = 100 | 2024 = 100 |
 | Parts | all homes ("villas & units"), flats ("units"), villas | General, Flats, Villas; from Q1 2024 also Primary and Secondary, each Exist and Off-Plan | General, Units, Villas; each New and Renew |
-| Span in the open data | March 2011 to May 2024 (monthly) | Q1 2020 to Q2 2026 | January 2025 to October 2026 |
+| Span in the open data | March 2011 to May 2024 (monthly) | Q1 2020 to Q3 2026 | January 2025 to November 2026 |
 | Method published | yes: hedonic regression, double-imputation Fisher index, smoothed | not found | not found |
 | Also published as | an AED "index price" beside each value | | |
 
@@ -89,7 +89,7 @@ existing lease).
 **Method.** Not found on the pages we could read; see `GAPS.md`.
 
 **What it shows.** Rents on new leases and on renewals did not move together in 2026. New-lease rents for flats peaked
-in May 2026 (117.48) and fell to 116.28 by October; renewals rose every month to 115.23. Renewals are limited by
+in May 2026 (117.48) and fell to 115.84 by November; renewals rose every month to 115.40. Renewals are limited by
 Dubai's rent-increase rules (Decree No. 43 of 2013), so they follow the market late.
 
 ## Indices often quoted that are not in this file

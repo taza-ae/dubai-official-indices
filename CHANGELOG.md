@@ -2,11 +2,20 @@
 
 ## Unreleased
 
+New periods from the publisher, read from the portal on 23 December 2026:
+
+- DDSE Residential Property Price Index: Q3 2026 added (all homes 108.45, after 109.50 in Q2).
+- DDSE Residential Rent Price Index: November 2026 added (all homes 115.62, after 115.67 in October).
+- No earlier value was revised. `data/indices_long.csv` now holds 1,712 values in 40 series.
+- The charts follow the last period in the data; the facts, the README and `INDICES.md` are brought up to it.
+
+Tools:
+
 - `scripts/fetch.py` reads the two DDSE tables from the portal again and rewrites their copies in `sources/`. The
   portal serves them without signing in, which `GAPS.md` had wrong.
-- Second reading on 23 December 2026: all 352 values of the two DDSE tables equal the first copy, none revised.
+- Second reading on 23 December 2026: all 352 values of the first copy were equal, none revised.
 - The day each source file was read is kept in `sources/retrieved.json`; `retrieved_date` follows it and
-  `tests/verify.py` checks it. No change in the data.
+  `tests/verify.py` checks it.
 
 ## v1.0.2
 
