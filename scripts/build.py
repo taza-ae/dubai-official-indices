@@ -14,7 +14,7 @@ SRC = os.path.join(ROOT, "sources")
 DLD_FILE = "residential_sale_index_2026-11-01_18-18-19_0001.csv"
 PRICE_FILE = "residential_price_index_base2024.csv"
 RENT_FILE = "residential_rent_index_base2024.csv"
-RETRIEVED = "2026-11-24"
+RETRIEVED_FILE = "retrieved.json"    # file name -> the day it was read from the portal (kept by fetch.py)
 
 INDICES = OrderedDict([
     ("dld_mo_asher_sales", dict(
@@ -144,6 +144,8 @@ def series_id(r):
 
 def main():
     rows = read_dld() + read_wide(PRICE_FILE, "ddse_rppi", "Q") + read_wide(RENT_FILE, "ddse_rent", "M")
+    with open(os.path.join(SRC, RETRIEVED_FILE), encoding="utf-8") as f:
+        retrieved = json.load(f)
     for r in rows:
         r["series_id"] = series_id(r)
         r["period_start"], r["period_end"] = period_bounds(r["frequency"], r["period"])
@@ -151,7 +153,7 @@ def main():
         r["publisher"] = meta["publisher"]
         r["index_name"] = meta["index_name"]
         r["kind"] = meta["kind"]
-        r["retrieved_date"] = RETRIEVED
+        r["retrieved_date"] = retrieved[r["source_file"]]
     rows.sort(key=lambda r: (list(INDICES).index(r["index_id"]), r["series_id"], r["period_start"]))
 
     os.makedirs(os.path.join(ROOT, "data"), exist_ok=True)

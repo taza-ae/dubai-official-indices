@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+- `scripts/fetch.py` reads the two DDSE tables from the portal again and rewrites their copies in `sources/`. The
+  portal serves them without signing in, which `GAPS.md` had wrong.
+- Second reading on 23 December 2026: all 352 values of the two DDSE tables equal the first copy, none revised.
+- The day each source file was read is kept in `sources/retrieved.json`; `retrieved_date` follows it and
+  `tests/verify.py` checks it. No change in the data.
+
 ## v1.0.2
 
 - First release archived on Zenodo, with a DOI. No change in the data.

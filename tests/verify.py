@@ -5,6 +5,7 @@ Written apart from scripts/build.py on purpose: it reads sources/ again in its o
 Standard library only. Exit code 0 means every check passed.
 """
 import csv
+import json
 import io
 import math
 import os
@@ -79,8 +80,14 @@ def main():
             if v == "" or col in (first_col, "first_date_of_month", "load_timestamp"):
                 continue
             check((name, (line_no, col)) in used, "source cell not published: %s line %d %s" % (name, line_no, col))
+    with open(os.path.join(ROOT, "sources", "retrieved.json"), encoding="utf-8") as f:
+        retrieved = json.load(f)
     for name in os.listdir(os.path.join(ROOT, "sources")):
-        check(name in sources, "source file not used: %s" % name)
+        check(name in sources or name == "retrieved.json", "source file not used: %s" % name)
+    check(sorted(retrieved) == sorted(sources), "retrieved.json does not name the source files")
+    for r in longrows:
+        check(r["retrieved_date"] == retrieved.get(r["source_file"]),
+              "retrieved_date differs from retrieved.json: %s %s" % (r["series_id"], r["period"]))
 
     # 3. the rebased file follows from the published values
     values = {(r["series_id"], r["period"]): float(r["value"]) for r in longrows}

@@ -102,10 +102,11 @@ releases of 2020 to 2022: 31 are equal and one AED index price differs by AED 1.
 ## Limits
 
 - The open copy of **Mo'asher ends in May 2024**. The two price indices overlap only from Q1 2020 to Q1 2024.
-- **The two DDSE tables** were copied from the portal's answer on the day of download. No second publication of
-  their values was found without signing in, so they are checked against that copy only. See [`GAPS.md`](GAPS.md).
+- **The two DDSE tables** have one source, the portal's own answer. A second reading a month after the first gave
+  the same values cell by cell; no other publication of the values was found. See [`GAPS.md`](GAPS.md).
 - **No method** was found for the two DDSE indices, and no release date.
-- **Revisions** of the DDSE indices cannot be judged from one copy; later editions will log every change.
+- **Revisions** of the DDSE indices: none between the two readings so far. [`scripts/fetch.py`](scripts/fetch.py)
+  prints every revised value when the tables are read again, and the changelog records them.
 - DLD says Mo'asher should not be used for pricing or investment decisions. Index values describe the market, not a
   home.
 
