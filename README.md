@@ -181,8 +181,8 @@ A short machine-readable summary is in [`llms.txt`](llms.txt).
   the same apartment buildings, city lines from every base year
 - [Dubai homes pipeline](https://github.com/taza-ae/dubai-homes-pipeline): homes due and homes finished by year,
   city totals from the projects register
-- [Dubai's AED 2 million line](https://github.com/taza-ae/dubai-golden-visa-line): registered home sales just above
-  and just below the Golden Visa threshold, year by year
+- [EIBOR and home loans](https://github.com/taza-ae/uae-eibor): the UAE Base Rate and EIBOR as tables, and what a
+  rate move does to a monthly payment, with a calculator
 - [All open data and tools from Taza](https://taza.ae/open-data/?utm_source=github&utm_medium=referral&utm_campaign=dubai-official-indices&utm_content=readme), also on [GitHub](https://github.com/taza-ae)
 
 Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
