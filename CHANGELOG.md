@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## v1.1.0
 
 New periods from the publisher, read from the portal on 23 December 2026:
 
