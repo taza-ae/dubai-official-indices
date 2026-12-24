@@ -92,6 +92,13 @@ existing lease).
 in May 2026 (117.48) and fell to 115.84 by November; renewals rose every month to 115.40. Renewals are limited by
 Dubai's rent-increase rules (Decree No. 43 of 2013), so they follow the market late.
 
+**How to read it.** The rent index moves slowly, much like an average of the last twelve months. We rebuilt it from the
+open rent contracts. For flat renewals, a twelve-month average stays within about 0.3 points of the published values over
+23 months, against 2.7 points without averaging. For new flat leases the figures are 1.0 and 7.3. **This is our inference;
+the publisher does not state it where we looked.** In practice the index turns months after rents do: the index for new
+flat leases peaked in May 2026, while in a fixed set of apartment buildings the rents on new leases were highest in
+February.
+
 ## Indices often quoted that are not in this file
 
 - **DLD's Mo'asher rental index.** DLD published a rental Mo'asher in 2022 releases (for example 0.947 for Q1 2022),
@@ -102,7 +109,7 @@ Dubai's rent-increase rules (Decree No. 43 of 2013), so they follow the market l
   square metre, valuations, averages). The international databases of residential property prices, such as the Bank
   for International Settlements, show REIDIN's series for Dubai and the UAE and label the compiler as private sector.
   They are not official and are not copied here.
-- **Taza's own figures.** None are used here.
+- **Taza's own figures.** None are in the data. The reading of the rent index in section 3 rests on a test of ours and says so.
 
 ## Why two official price indices disagree
 

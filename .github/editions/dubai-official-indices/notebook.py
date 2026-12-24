@@ -21,7 +21,7 @@ def table(name):
     hits = glob.glob(f"/kaggle/input/**/{name}", recursive=True)
     if hits:
         return pd.read_csv(hits[0])
-    return pd.read_csv(f"https://raw.githubusercontent.com/taza-ae/dubai-official-indices/v1.1.0/data/{name}")
+    return pd.read_csv(f"https://raw.githubusercontent.com/taza-ae/dubai-official-indices/v1.1.1/data/{name}")
 
 
 reb = table("indices_rebased.csv")

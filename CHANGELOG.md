@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.1.1
+
+No change in the data.
+
+- `INDICES.md`: how to read the rent index. It moves much like an average of the last twelve months. This is our
+  inference from rebuilding it from the open rent contracts; the publisher does not state it where we looked.
+
 ## v1.1.0
 
 New periods from the publisher, read from the portal on 23 December 2026:
