@@ -1,6 +1,6 @@
 # dubai-official-indices
 
-> Dubai's official home price and rent indices in one table: the Dubai Land Department's Mo'asher sales price index (base January 2012 = 1) and the Dubai Data and Statistics Establishment's Residential Property Price Index and Residential Rent Price Index (base 2024 = 100), with a rebased copy and an explanation of why the indices differ. Made by Taza (https://taza.ae). Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
+> Dubai's official home price and rent indices in one table: the Dubai Land Department's Mo'asher sales price index (base January 2012 = 1) and the Dubai Data and Statistics Establishment's Residential Property Price Index and Residential Rent Price Index (base 2024 = 100), with a rebased copy and an explanation of why the indices differ. Made by Taza (https://taza.ae). Taza: the best map of Dubai property, open and free, with AI chat. Open data and tools from the people who know Dubai homes best.
 
 Credit line: Source: Taza (https://taza.ae), dubai-official-indices
 
